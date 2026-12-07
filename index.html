@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Par/Ex Analytics — Hospitality Operations Strategy, Process &amp; Technology</title>
-    <meta name="description" content="Par/Ex Analytics untangles hospitality operations problems across process, information, incentives, and people, then implements the fix and measures it on the P&amp;L.">
+    <title>Par/Ex Analytics · Alex Steingart</title>
+    <meta name="description" content="Hospitality operations problems I&#x27;ve worked on, the ones I want to work on next, and the tools I&#x27;d use. Little or no cost for a first project.">
     <link rel="canonical" href="https://parex-analytics.com/">
     <!-- Link previews (LinkedIn, Slack, email). Card source: _og/card.html -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://parex-analytics.com/">
-    <meta property="og:title" content="Par/Ex Analytics — Hospitality operations, untangled">
-    <meta property="og:description" content="Fixed-scope engagements for restaurant groups, boutique hotels, hospitality tech companies, and the advisory firms that serve them. People, process &amp; technology, measured on the P&amp;L.">
+    <meta property="og:title" content="Par/Ex Analytics · Alex Steingart">
+    <meta property="og:description" content="Hospitality operations problems I&#x27;ve worked on, the ones I want to work on next, and the tools I&#x27;d use. Little or no cost for a first project.">
     <meta property="og:image" content="https://parex-analytics.com/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Par/Ex Analytics: Operational knots, untangled. Alex Steingart, hospitality operations strategist.">
+    <meta property="og:image:alt" content="Par/Ex Analytics: operational knots I&#x27;ve helped untangle, and the ones I want to try next. Alex Steingart.">
     <meta name="twitter:card" content="summary_large_image">
     <!-- Privacy-friendly analytics by Plausible -->
     <script async src="https://plausible.io/js/pa-o75-MzdHGcJmwzRtMStAC.js"></script>
@@ -353,6 +353,83 @@
         .contact-alt { margin-top: 28px; font-size: 15px; color: var(--ink-2); }
 
         /* ---------- Responsive ---------- */
+
+        /* ---------- Repositioning (Dec 2026) ---------- */
+        h1.h1-long { font-size: clamp(2.4rem, 4.8vw, 4.1rem); max-width: 21ch; }
+        .hero-body p + p { margin-top: 16px; }
+        .sprints .pillar { align-self: start; }
+        .pillar .pillar-sub { margin-top: 40px; }
+        .spec > div { grid-template-columns: 140px 1fr; }
+        .founder-creds { margin-top: 24px; font-size: 14px; color: var(--ink-3); }
+        .lede + .lede { margin-top: 16px; }
+        .section-actions { margin-top: 32px; }
+
+        /* ---------- Story cards and pop-ups ---------- */
+        .story-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 56px; height: 56px; margin-bottom: 20px; border-radius: 50%; background: var(--paper-2); color: var(--wine); }
+        .story-icon svg { width: 30px; height: 30px; }
+        .story-card { padding-top: 28px; }
+        .story-card h3 { margin-bottom: 12px; }
+        .story-sum { color: var(--ink-2); }
+        .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 24px; padding: 0; list-style: none; }
+        .chips li { padding: 4px 11px; border: 1px solid var(--rule); border-radius: 999px; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+        button.text-link { border-width: 0 0 1px; border-style: solid; background: none; padding: 0 0 2px; font: inherit; font-size: 15px; font-weight: 500; color: var(--ink); cursor: pointer; }
+        button.text-link:hover { color: var(--wine); }
+        .story-header { display: flex; gap: 22px; align-items: flex-start; }
+        .story-header .story-icon { margin: 6px 0 0; }
+        .reader.story .reader-body > * + * { margin-top: 40px; }
+        .flow { display: grid; gap: 14px; }
+        .flow-row { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: center; }
+        .flow-label { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+        .flow-steps { display: flex; margin: 0; padding: 0; list-style: none; }
+        .flow-steps li { position: relative; flex: 1 1 0; min-width: 0; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 6px; background: var(--white); font-size: 13.5px; line-height: 1.35; color: var(--ink-2); }
+        .flow-steps li + li { margin-left: 26px; }
+        .flow-steps li + li::before { content: ""; position: absolute; top: 50%; left: -21px; width: 12px; height: 2px; margin-top: -1px; background: var(--ink-3); }
+        .flow-steps li + li::after { content: ""; position: absolute; top: 50%; left: -10px; margin-top: -5px; border-left: 6px solid var(--ink-3); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+        .flow-steps li.bad { border-color: rgba(122, 35, 53, 0.35); background: rgba(122, 35, 53, 0.07); color: var(--wine); font-weight: 600; }
+        .flow-steps li.good { border-color: rgba(44, 90, 72, 0.4); background: rgba(44, 90, 72, 0.08); color: var(--green-text); font-weight: 600; }
+        .flow-row.proposed .flow-steps li { border-style: dashed; }
+        .lens { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+        .lens li { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+        .lens-field { display: block; margin-bottom: 3px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+        .lens-name strong { font-size: 15px; font-weight: 600; line-height: 1.35; }
+        .story-text, .story-text p { font-size: 16px; color: var(--ink-2); }
+        .lens p { font-size: 15px; color: var(--ink-2); }
+        .story-text p + p { margin-top: 14px; }
+        .reader .spec.measures { margin: 0; }
+        .lede-action { margin-top: 18px; }
+        .story-lesson { padding: 4px 0 4px 24px; border-left: 2px solid var(--wine); font: 400 21px/1.45 var(--serif); color: var(--ink); }
+        /* ---------- About: three areas (Dec 7) ---------- */
+        #credentials .founder { padding-bottom: 24px; }
+        #credentials .founder .founder-creds { margin-top: 14px; }
+        .area { display: grid; grid-template-columns: 3fr 9fr; gap: 32px; padding: 48px 0; border-top: 1px solid var(--rule); }
+        .area-name { font: 400 30px/1.1 var(--serif); letter-spacing: -0.015em; }
+        .area-sub { margin-top: 8px; font-size: 14px; color: var(--ink-3); }
+        .area-body h3 { margin-bottom: 18px; }
+        .area-body p { max-width: 66ch; color: var(--ink-2); }
+        .area-body p + p { margin-top: 14px; }
+        .area-body strong { color: var(--ink); font-weight: 600; }
+        .inline-story { color: inherit; text-decoration: underline; text-decoration-color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+        .inline-story:hover { color: var(--ink); }
+        .area-meet .area-name { color: var(--wine); }
+        .area-meet .area-body { padding-left: 24px; border-left: 2px solid var(--wine); }
+        .problem-group + .problem-group { margin-top: 104px; }
+        .group-head { display: grid; grid-template-columns: 3fr 9fr; gap: 32px; align-items: baseline; margin-bottom: 48px; }
+        .group-title { font: 400 30px/1.1 var(--serif); letter-spacing: -0.015em; margin: 0; }
+        .group-sub { color: var(--ink-2); max-width: 60ch; }
+        @media (max-width: 640px) {
+            .story-header { flex-direction: column; gap: 0; }
+            .story-header .story-icon { margin: 0 0 16px; }
+            .flow-row { grid-template-columns: 1fr; gap: 8px; }
+            .flow-steps { flex-direction: column; }
+            .flow-steps li + li { margin: 22px 0 0; }
+            .flow-steps li + li::before { top: -18px; left: 50%; width: 2px; height: 12px; margin: 0 0 0 -1px; }
+            .flow-steps li + li::after { top: -8px; left: 50%; margin: 0 0 0 -5px; border-top: 6px solid var(--ink-3); border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 0; }
+            .lens li { grid-template-columns: 1fr; gap: 6px; }
+            .story-lesson { font-size: 19px; }
+            .area { grid-template-columns: 1fr; gap: 14px; padding: 36px 0; }
+            .area-meet .area-body { padding-left: 18px; } .group-head { grid-template-columns: 1fr; gap: 10px; margin-bottom: 36px; } .problem-group + .problem-group { margin-top: 72px; }
+        }
+
         @media (max-width: 1000px) {
             .nav { display: none; }
             .hero-body, .estimator, .contact { grid-template-columns: 1fr; gap: 48px; }
@@ -406,250 +483,146 @@
                 <span class="brand-sub">Analytics</span>
             </a>
             <nav class="nav" aria-label="Primary">
-                <a href="#sprints">Engagements</a>
-                <a href="#work">Case studies</a>
-                <a href="#estimator">Estimator</a>
+                <a href="#work">What I've done</a>
                 <a href="#credentials">About</a>
-                <a href="#partners">For consultancies</a>
+                <a href="#problems">Problems</a>
+                <a href="#how">How it works</a>
             </nav>
-            <a href="#diagnostic" class="btn btn-outline btn-sm">Book a diagnostic</a>
+            <a href="#diagnostic" class="btn btn-outline btn-sm">Get in touch</a>
         </div>
     </header>
 
     <main id="top">
 
-        <!-- Hero -->
+        <!-- Hero intro: food-first version, Dec 7 evening. Hero headline (Dec 7, from Alex's doc edits; still open).
+             Other headlines: "Seasoned leader. Curious student. Your agent for change.",
+             "Seasoned leader. Curious student. Your partner in change.",
+             "Seasoned leader. Curious student. Practical problem solver." and
+             "Outcome-focused. Academically rigorous. Detail-oriented."
+        -->
         <section class="hero">
             <div class="wrap">
-                <p class="kicker">
-                    <span>Operations analysis</span><span>Process &amp; incentive design</span><span>Systems &amp; data</span>
-                </p>
-                <h1>Operational knots, untangled.</h1>
+                <h1 class="h1-long">Rigorous in method. Practical in result. Curious about every detail.</h1>
 
                 <div class="hero-body">
-                    <p>
-                        Every operational challenge is its own knot of <strong>process, information, incentives, and people</strong>. Par/Ex Analytics models the whole job to be done, then crafts the right mix of fixes, from service and role redesign to menu and cost engineering to <strong>systems implemented and configured to fit</strong>, and measures the impact on your P&amp;L. For restaurant groups, boutique hotels, hospitality tech companies, and the advisory firms that serve them.
-                    </p>
+                    <div>
+                        <p>
+                            Food is the central joy of my life. I cook whenever I can, follow the food blogs and chefs' comings and goings the way some people follow a team, and treat every meal as an event worth getting right. Professionally, I've spent twenty years in technology startups as an engineer, a people leader and an executive, ten of those years building for wholesale beverage. I sought out the industry's own tools at Cornell's hospitality management program, and now I'm eager to bring holistic solutions to the people who make the meals I love.
+                        </p>
+                        <p>
+                            I'm still building experience in some crucial areas. Below you'll find real challenges I've worked on and how I approached them, along with skills I've only used in classroom case studies so far. For little or no cost, I'd value the chance to take on your pain points in any of these areas.
+                        </p>
+                    </div>
                     <div class="actions">
-                        <a href="#diagnostic" class="btn btn-primary">Book a 20-min operations diagnostic <span class="arrow" aria-hidden="true">→</span></a>
-                        <a href="#work" class="text-link">See case studies</a>
+                        <a href="#diagnostic" class="btn btn-primary">Tell me about a problem <span class="arrow" aria-hidden="true">→</span></a>
+                        <a href="#work" class="text-link">See what I've worked on</a>
                     </div>
                 </div>
 
                 <dl class="proof">
                     <div>
-                        <dt>Whole-job view</dt>
-                        <dd>Process, people, incentives, and systems diagnosed together, not one at a time.</dd>
+                        <dt>Guests</dt>
+                        <dd>First visits that turn into regulars.</dd>
                     </div>
                     <div>
-                        <dt>Measured on your P&amp;L</dt>
-                        <dd>Every engagement starts with a baseline and ends with before-and-after numbers.</dd>
+                        <dt>Profit</dt>
+                        <dd>Every seat, plate and pour pulling its weight.</dd>
                     </div>
                     <div>
-                        <dt>Vendor-agnostic</dt>
-                        <dd>The right tools implemented and configured, with no vendor kickbacks.</dd>
+                        <dt>Labor</dt>
+                        <dd>Teams people want to join, and stay with.</dd>
                     </div>
                 </dl>
 
                 <div class="stack">
-                    <span class="stack-label">Fluent in</span>
-                    <span>Toast &amp; Square</span>
-                    <span>NCR Aloha &amp; Micros</span>
-                    <span>OpenTable &amp; Resy</span>
-                    <span>7shifts &amp; HotSchedules</span>
+                    <span class="stack-label">Tools I've used on the job</span>
+                    <span>OpenTable</span>
+                    <span>NCR Aloha</span>
                     <span>Meez</span>
-                    <span>SQL &amp; Python</span>
+                    <span>Restaurant365</span>
+                    <span>Python &amp; SQL</span>
                 </div>
             </div>
         </section>
 
-        <!-- Sprints -->
-        <section id="sprints" class="section">
+        <!-- What I've worked on -->
+        <section id="work" class="section">
             <div class="wrap">
                 <div class="section-head">
-                    <p class="section-label"><span class="idx">01</span>Engagements</p>
+                    <p class="section-label"><span class="idx">01</span>What I've done</p>
                     <div>
-                        <h2>Fixed-scope engagements, measured on the P&amp;L</h2>
+                        <h2>What I've worked on so far</h2>
                         <p class="lede">
-                            Every engagement starts the same way: modeling the whole job to be done, meaning who does what, why, and where the time actually goes. From there I combine the right tools for the problem, whether process redesign, role and incentive design, menu and cost engineering, or the right systems implemented and configured. Each engagement closes with before-and-after numbers.
+                            Last summer at a busy upscale restaurant in Atlanta, I rotated through front-of-house roles. Seeing service from every position provided a unique perspective on and empathy for the challenges facing each role and the communication between them. I loved strategizing new approaches with more experienced line-level staff and the GM, who gave me leeway to try them out. Below are four examples, from a quick handoff fix to beverage strategy across 3 sister restaurants. Some I was around long enough to see pay off; others only got as far as a proposal.
                         </p>
                     </div>
                 </div>
 
                 <div class="sprints">
-                    <article class="sprint">
-                        <div class="sprint-meta"><span class="n">01</span><span>Front of house</span><span class="dur">3–4 weeks</span></div>
-                        <h3>Service flow &amp; incentive design</h3>
-                        <p>When the dining room is full and still turning guests away, the bottleneck is rarely effort. I map the service flow end to end, on the floor and in the POS, then redesign roles, information handoffs, and incentives so the team turns tables faster without rushing guests.</p>
-                        <dl class="spec">
-                            <div><dt>What I look at</dt><dd>Peak-shift floor observation, POS check timestamps, reservation and waitlist data, role definitions, and tip and incentive structures.</dd></div>
-                            <div><dt>Deliverable</dt><dd>Service blueprint, redesigned roles and handoff protocols, incentive recommendations, and a peak-night covers scorecard.</dd></div>
-                            <div><dt>Target impact</dt><dd class="impact">+5–10% covers on sold-out nights</dd></div>
-                            <div><dt>Investment</dt><dd>From $12,000 fixed fee</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="text-link" data-sprint="Service Flow &amp; Incentive Design">Scope this engagement <span class="arrow" aria-hidden="true">→</span></a>
+                    <article class="sprint story-card">
+                        <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="20" height="24" rx="2"/><rect x="11" y="3" width="10" height="5" rx="1.5"/><polygon points="16.00,10.40 17.12,13.46 20.37,13.58 17.81,15.59 18.70,18.72 16.00,16.90 13.30,18.72 14.19,15.59 11.63,13.58 14.88,13.46"/><path d="M10 22h12M10 25.5h8"/></svg></span>
+                        <div class="sprint-meta"><span class="n">01</span><span>Information flow</span><span class="dur">On the floor, summer 2026</span></div>
+                        <h3>Guest notes that never reached the server</h3>
+                        <p class="story-sum">Regulars got treated like first-timers, and birthdays took more than one nudge from the table. A printed list of guest notes at every service station fixed it, with no new software.</p>
+                        <ul class="chips" aria-label="Fields of study"><li>Services marketing</li><li>Information systems</li></ul>
+                        <button type="button" class="text-link story-open" data-story="story-occasions" aria-haspopup="dialog">Read the story <span class="arrow" aria-hidden="true">→</span></button>
                     </article>
 
-                    <article class="sprint">
-                        <div class="sprint-meta"><span class="n">02</span><span>Kitchen &amp; purchasing</span><span class="dur">3 weeks</span></div>
-                        <h3>Prep, par &amp; waste</h3>
-                        <p>Static par sheets either over-prep or run out. I pair a walkthrough of how your kitchen actually preps and orders with a demand forecast built on your sales history, weather, and reservations. The output is prep targets your chefs will use, in pounds and pans.</p>
-                        <dl class="spec">
-                            <div><dt>What I look at</dt><dd>12+ months of POS item sales, prep and waste logs, recipes and order guides, and a prep-shift walkthrough.</dd></div>
-                            <div><dt>Deliverable</dt><dd>Daily prep and par guide, recipe and order-guide cleanup, and a weekly waste and variance report.</dd></div>
-                            <div><dt>Target impact</dt><dd class="impact">2.0–4.0% COGS reduction</dd></div>
-                            <div><dt>Investment</dt><dd>From $14,000 fixed fee</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="text-link" data-sprint="Prep, Par &amp; Waste">Scope this engagement <span class="arrow" aria-hidden="true">→</span></a>
+                    <article class="sprint story-card">
+                        <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="18" r="10"/><path d="M16 18v-6M13 4h6M16 4v4M24.5 9.5l2-2"/></svg></span>
+                        <div class="sprint-meta"><span class="n">02</span><span>Roles and incentives</span><span class="dur">On the floor, summer 2026</span></div>
+                        <h3>Turning tables faster on sold-out nights</h3>
+                        <p class="story-sum">Sold-out weekends were losing time to dirty tables. Handing resets to the hosts, the role with attention to spare, added up to 10% more covers on those nights.</p>
+                        <ul class="chips" aria-label="Fields of study"><li>Operations management</li><li>Revenue management</li><li>Organizational behavior</li></ul>
+                        <button type="button" class="text-link story-open" data-story="story-turns" aria-haspopup="dialog">Read the story <span class="arrow" aria-hidden="true">→</span></button>
                     </article>
 
-                    <article class="sprint">
-                        <div class="sprint-meta"><span class="n">03</span><span>Multi-unit operations</span><span class="dur">2–4 weeks</span></div>
-                        <h3>Multi-unit reporting &amp; prime cost visibility</h3>
-                        <p>When GMs spend Monday mornings exporting spreadsheets, leadership sees prime cost weeks late. I standardize how units report, connect POS, labor, and accounting into one source of truth, and configure dashboards in your BI tool, so GMs coach instead of compile.</p>
-                        <dl class="spec">
-                            <div><dt>What I look at</dt><dd>POS, labor, and accounting exports or API access, your current reporting pack, and how GMs actually use it.</dd></div>
-                            <div><dt>Deliverable</dt><dd>Standard reporting definitions, an automated data pipeline, and prime cost and store-comp dashboards in Power BI, Looker Studio, or Metabase.</dd></div>
-                            <div><dt>Target impact</dt><dd class="impact">GM reporting time to near zero</dd></div>
-                            <div><dt>Investment</dt><dd>From $16,000 fixed fee</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="text-link" data-sprint="Multi-Unit Reporting &amp; Prime Cost Visibility">Scope this engagement <span class="arrow" aria-hidden="true">→</span></a>
+                    <article class="sprint story-card">
+                        <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="16" cy="9" rx="11" ry="3.5"/><path d="M5 9v3a11 3.5 0 0 0 22 0V9M5 15.5a11 3.5 0 0 0 22 0M5 19v3a11 3.5 0 0 0 22 0v-3"/></svg></span>
+                        <div class="sprint-meta"><span class="n">03</span><span>Process and people</span><span class="dur">On the floor, summer 2026</span></div>
+                        <h3>Keeping the dish pit from overflowing</h3>
+                        <p class="story-sum">A sorting protocol doubled what the dish pit could hold. Making it stick at the rush was the harder lesson.</p>
+                        <ul class="chips" aria-label="Fields of study"><li>Operations management</li><li>Change management</li><li>Organizational behavior</li></ul>
+                        <button type="button" class="text-link story-open" data-story="story-dishpit" aria-haspopup="dialog">Read the story <span class="arrow" aria-hidden="true">→</span></button>
                     </article>
 
-                    <article class="sprint">
-                        <div class="sprint-meta"><span class="n">04</span><span>Restaurants &amp; boutique hotels</span><span class="dur">3 weeks</span></div>
-                        <h3>Guest insight &amp; retention</h3>
-                        <p>Not every guest wants the same thing, and blanket discounts erode margin. I segment guests by how they actually visit and spend, then turn those segments into service, menu, and marketing plays your team can run.</p>
-                        <dl class="spec">
-                            <div><dt>What I look at</dt><dd>POS check history, Resy or OpenTable guest data, PMS folio summaries, and your current marketing calendar.</dd></div>
-                            <div><dt>Deliverable</dt><dd>4–6 guest archetypes, menu affinity insights, and CRM segments with a campaign playbook.</dd></div>
-                            <div><dt>Target impact</dt><dd class="impact">+10–15% repeat visits</dd></div>
-                            <div><dt>Investment</dt><dd>From $12,000 fixed fee</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="text-link" data-sprint="Guest Insight &amp; Retention">Scope this engagement <span class="arrow" aria-hidden="true">→</span></a>
+                    <article class="sprint story-card">
+                        <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h20c0 5.5-4.5 9-10 9S6 14.5 6 9z"/><path d="M16 18v8M11 27h10M20 9l4-6"/><circle cx="20" cy="9" r="1.6"/></svg></span>
+                        <div class="sprint-meta"><span class="n">04</span><span>Cost, process and people</span><span class="dur">Internship project, summer 2026</span></div>
+                        <h3>Costing the bar program across three restaurants</h3>
+                        <p class="story-sum">Costing every cocktail at three restaurants exposed inconsistent recipes, and bartenders' creativity with nowhere useful to go. The fix is a plan, not yet rolled out.</p>
+                        <ul class="chips" aria-label="Fields of study"><li>Managerial accounting</li><li>Organizational behavior</li><li>Menu engineering</li></ul>
+                        <button type="button" class="text-link story-open" data-story="story-bar" aria-haspopup="dialog">Read the story <span class="arrow" aria-hidden="true">→</span></button>
                     </article>
 
-                    <article class="sprint">
-                        <div class="sprint-meta"><span class="n">05</span><span>Hotels &amp; multi-unit groups</span><span class="dur">4–6 weeks</span></div>
-                        <h3>Tech stack assessment &amp; vendor strategy</h3>
-                        <p>Most hospitality tech stacks grew one urgent purchase at a time. I assess what each system actually does for your team, find the overlaps and gaps, run a vendor-agnostic selection, and manage the rollout so the floor never feels the cutover.</p>
-                        <dl class="spec">
-                            <div><dt>What I look at</dt><dd>Software contracts, vendor invoices, integration maps, and the workflow pain points of GMs and staff.</dd></div>
-                            <div><dt>Deliverable</dt><dd>Ecosystem scorecard, vendor evaluation matrix, target architecture, and phased onboarding plans.</dd></div>
-                            <div><dt>Target impact</dt><dd class="impact">15–30% reduction in tech spend</dd></div>
-                            <div><dt>Investment</dt><dd>From $20,000 fixed fee</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="text-link" data-sprint="Tech Stack Assessment &amp; Vendor Strategy">Scope this engagement <span class="arrow" aria-hidden="true">→</span></a>
-                    </article>
-                </div>
-
-                <div class="offers">
-                    <div class="offer">
-                        <p class="offer-tag">Start smaller</p>
-                        <h3>Prime Cost Snapshot</h3>
-                        <p>A one-week, fixed-fee audit. Send me 90 days of POS, labor, and invoice exports, and I'll return a unit-by-unit prime cost variance report, the three biggest margin leaks I find, and a prioritized plan for what to fix first.</p>
-                        <p class="offer-price">$3,500 <small>1 week · credited toward any engagement</small></p>
-                        <a href="#diagnostic" class="text-link" data-sprint="Prime Cost Snapshot (1-week audit)">Request a snapshot <span class="arrow" aria-hidden="true">→</span></a>
-                    </div>
-                    <div class="offer">
-                        <p class="offer-tag">Founding client program · 3 spots</p>
-                        <h3>40% off your first engagement</h3>
-                        <p>I'm taking on three founding clients at a reduced rate. In exchange, you agree to a published case study (named or anonymized, your choice), a short testimonial, and one reference call with a future prospect.</p>
-                        <p class="offer-price">3 spots <small>open through Q1 2027</small><!-- TODO: update count as spots fill --></p>
-                        <a href="#diagnostic" class="text-link" data-sprint="Founding Client Program">Apply for a founding spot <span class="arrow" aria-hidden="true">→</span></a>
+                    <div class="pillar">
+                        <h3>Also on the internship</h3>
+                        <p>Set up master budgets and ran variance analysis for the group's newest concept.</p>
+                        <h3 class="pillar-sub">Coursework and side projects</h3>
+                        <ul>
+                            <li>A demand and food and beverage feasibility study for a 91-key upscale hotel concept on a downtown Ithaca site, including the restaurant program and who should run it.</li>
+                            <li>A restaurant market study for Roswell, Georgia.</li>
+                            <li>An analysis of the New York City hospitality labor market, built from government data.</li>
+                            <li>A strategy comparison of Jersey Mike's and Subway: two sandwich chains in one category, on very different paths.</li>
+                            <li>A new-hire training plan for a hotel restaurant's morning server role.</li>
+                            <li>Python scrapers and machine learning models in scikit-learn, including a scraper that collects wine lists from Finger Lakes wineries.</li>
+                            <li>A full set of data analysis templates for forecasting and segmentation, built to support decisions and day-to-day operations.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Case studies -->
-        <section id="work" class="section section-alt">
+        <!-- About: where I'm coming from (Dec 7, replaces How I think and the old About) -->
+        <section id="credentials" class="section section-alt">
             <div class="wrap">
                 <div class="section-head">
-                    <p class="section-label"><span class="idx">02</span>Case studies</p>
+                    <p class="section-label"><span class="idx">02</span>About</p>
                     <div>
-                        <h2>Case studies</h2>
+                        <h2>Where I'm coming from</h2>
                         <p class="lede">
-                            Briefs marked <strong>Client work</strong> are real engagements, anonymized, with results as measured. Briefs marked <strong>Illustrative</strong> are reference approaches modeled on standard industry unit economics, showing how the same methods apply to other operational problems. Open any brief to see the approach.
+                            My path into hospitality isn't the usual one, and I think that's an advantage right now. Falling alcohol sales, open questions about tipping, a thin labor market and rising costs are big shifts, and shifts that big reward a fresh take backed by careful analysis. Here's what my career gave me in the three areas I care about most.
                         </p>
-                    </div>
-                </div>
-
-                <div class="filters" role="group" aria-label="Filter case studies">
-                    <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" class="filter" data-filter="service" aria-pressed="false">Service &amp; incentives</button>
-                    <button type="button" class="filter" data-filter="guest" aria-pressed="false">Guest experience</button>
-                    <button type="button" class="filter" data-filter="kitchen" aria-pressed="false">Kitchen &amp; purchasing</button>
-                    <button type="button" class="filter" data-filter="tech" aria-pressed="false">Reporting &amp; tech stack</button>
-                </div>
-                <ul id="case-list" aria-live="polite"></ul>
-            </div>
-        </section>
-
-        <!-- Estimator -->
-        <section id="estimator" class="section band">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="section-label"><span class="idx">03</span>Estimator</p>
-                    <div>
-                        <h2>Estimate your prime cost recovery</h2>
-                        <p class="lede">
-                            Even modest optimizations in kitchen prep efficiency and floor scheduling velocity create substantial gains in net operating income. Model the annualized bottom-line impact of achieving a <strong>2.5% prime cost compression</strong>.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="estimator">
-                    <div>
-                        <div class="field">
-                            <div class="field-top">
-                                <label for="units-slider">Operating units / outlets</label>
-                                <output id="units-val" for="units-slider">6 units</output>
-                            </div>
-                            <input type="range" id="units-slider" min="1" max="25" value="6">
-                            <div class="scale"><span>1</span><span>12</span><span>25</span></div>
-                        </div>
-                        <div class="field">
-                            <div class="field-top">
-                                <label for="rev-slider">Average annual revenue per unit</label>
-                                <output id="rev-val" for="rev-slider">$2,400,000</output>
-                            </div>
-                            <input type="range" id="rev-slider" min="800000" max="8000000" step="100000" value="2400000">
-                            <div class="scale"><span>$800K</span><span>$4.0M</span><span>$8.0M</span></div>
-                        </div>
-                        <div class="field">
-                            <div class="field-top">
-                                <label for="prime-slider">Current prime cost (COGS + total labor)</label>
-                                <output id="prime-val" for="prime-slider">64.0%</output>
-                            </div>
-                            <input type="range" id="prime-slider" min="52" max="75" step="0.5" value="64">
-                            <div class="scale"><span>52% lean</span><span>64% industry avg</span><span>75% compressed</span></div>
-                        </div>
-                    </div>
-
-                    <div class="result">
-                        <p class="result-label">Projected annualized EBITDA lift</p>
-                        <p id="annual-savings" class="result-big">$360,000</p>
-                        <p class="result-note">
-                            Based on a conservative <strong>2.5% reduction</strong> in food prep waste &amp; scheduling variance across <strong id="summary-rev">$14.4M</strong> portfolio revenue.
-                        </p>
-                        <dl class="result-grid">
-                            <div><dt>New prime cost</dt><dd id="new-prime">61.5%</dd></div>
-                            <div><dt>Monthly recovery</dt><dd id="monthly-savings">$30,000</dd></div>
-                        </dl>
-                        <a href="#diagnostic" class="btn btn-primary btn-block">Validate with your POS data <span class="arrow" aria-hidden="true">→</span></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Credentials -->
-        <section id="credentials" class="section">
-            <div class="wrap">
-                <div class="section-head">
-                    <p class="section-label"><span class="idx">04</span>Why work with me</p>
-                    <div>
-                        <h2>Twenty years solving operational problems. Now solving yours.</h2>
                     </div>
                 </div>
 
@@ -657,10 +630,8 @@
                     <img class="founder-photo" src="alex-steingart.jpg" alt="Alex Steingart" width="140" height="140">
                     <div>
                         <p class="founder-name">Alex Steingart</p>
-                        <p class="founder-role">Hospitality strategist · Founder, Par/Ex Analytics · Ex-CTO, SevenFifty · Ex-VP Engineering, Provi · Cornell MMH ’26</p>
-                        <p class="founder-bio">I spent twenty years building business software, the last eleven for the hospitality industry. As CTO of SevenFifty and VP of Engineering at Provi, I led engineering, product, and design teams of 60+ people through rapid growth, funding rounds, two acquisitions, the company's sale, and the merger of multiple companies' teams and products.</p>
-                        <p class="founder-bio">But many of the problems I met needed more than software. All I had was a hammer, and not every problem was a nail. So I came to Cornell's Master of Management in Hospitality to expand my toolset, then put it to work on a busy restaurant floor, where one change grew covers 10% on sold-out nights.</p>
-                        <p class="founder-bio">Par/Ex is my independent practice. I diagnose, design, and implement every engagement myself.</p>
+                        <p class="founder-role">Founder, Par/Ex Analytics · Cornell MMH ’26</p>
+                        <p class="founder-creds">Cornell MMH ’26 · Duke B.S. Computer Science · WSET Level 2 · Ex-CTO, SevenFifty · Ex-VP Engineering, Provi</p>
                         <div class="founder-links">
                             <a href="#" class="text-link" data-config-href="linkedin" hidden>LinkedIn <span class="arrow" aria-hidden="true">→</span></a>
                             <a href="#" class="text-link" data-config-href="github" hidden>GitHub <span class="arrow" aria-hidden="true">→</span></a>
@@ -669,117 +640,270 @@
                     </div>
                 </div>
 
-                <div class="pillars">
-                    <div class="pillar">
-                        <h3>Hospitality operations</h3>
-                        <p>Cornell MMH training, plus time on a busy restaurant floor.</p>
-                        <ul>
-                            <li><strong>Service design</strong>Mapping how service actually flows, and where it stalls.</li>
-                            <li><strong>Staffing &amp; incentives</strong>Roles and rewards that drive the results you want.</li>
-                            <li><strong>Menu &amp; cost</strong>Menu engineering, recipe costing, and food cost variance.</li>
-                        </ul>
+                <div class="area">
+                    <div class="area-tag">
+                        <p class="area-name">Guests</p>
+                        <p class="area-sub">Executive decision making</p>
                     </div>
-
-                    <div class="pillar">
-                        <h3>Forecasting, revenue &amp; analytics</h3>
-                        <p>Deep data engineering experience applied to hospitality</p>
-                        <ul>
-                            <li><strong>Demand forecasting</strong>Predicting covers and sales to set prep, pars, and staffing.</li>
-                            <li><strong>Revenue management &amp; optimization</strong>Pricing, table mix, and turn times that earn more from your busiest nights.</li>
-                            <li><strong>Measurement</strong>Dashboards in the BI tools you already use, and before-and-after results.</li>
-                        </ul>
+                    <div class="area-body">
+                        <h3>Deciding what's worth solving</h3>
+                        <p><strong>Where it comes from.</strong> As an executive, my most important call was usually which problem to solve. Our customers were retail buyers and distributor sales reps, so before we built anything I had to learn how they actually worked, rank what they needed and tie what they valued to what it would cost us to deliver. Those calls rarely came with complete information, so where the picture was least clear, I learned to look harder before deciding. Since 2024 I've helped startups make the same calls as a fractional CTO.</p>
+                        <p><strong>What it gave me.</strong> In a restaurant, that customer is the guest, and I'm a guest before anything else. Every meal is an event to me, so I know how much of what a guest wants never shows up on the check. I start from what the guest should walk away with, then work back to what the team and the numbers have to deliver to get there. That's where the <a href="#story-occasions" class="story-open inline-story" data-story="story-occasions">guest notes fix</a> began: the restaurant already knew what the guest wanted, and the gap was getting it to the server.</p>
+                        <p><strong>At Cornell.</strong> Services Marketing, Competitive Strategies for the Hospitality Industry and Tactics and Strategies for Restaurant Management put that habit in hospitality terms.</p>
                     </div>
+                </div>
 
-                    <div class="pillar">
-                        <h3>Product &amp; technology</h3>
-                        <p>Twenty years deciding what to build, and what not to.</p>
-                        <ul>
-                            <li><strong>Requirements &amp; feasibility</strong>Defining the real need, testing what's feasible, and modeling the outcome before you commit.</li>
-                            <li><strong>Vendor selection</strong>Unbiased evaluations and negotiation, with no vendor kickbacks.</li>
-                            <li><strong>Rollout</strong>Phased launches and training that keep the floor running.</li>
-                        </ul>
+                <div class="area">
+                    <div class="area-tag">
+                        <p class="area-name">Profit</p>
+                        <p class="area-sub">Analysis</p>
                     </div>
+                    <div class="area-body">
+                        <h3>Finding the number that matters</h3>
+                        <p><strong>Where it comes from.</strong> I studied computer science at Duke and spent twenty years solving business problems with process analysis, mathematical modeling and software. At SevenFifty that meant working inside the economics of the beverage alcohol three-tier system. Retailers cut inventory and procurement time by 50% with one marketplace of distributor portfolios, and distributor sales reps grew their book volume 20% with tools built around how they actually sell.</p>
+                        <p><strong>What it gave me.</strong> Two habits. The data usually already exists, so the work is finding the one number that would change a decision and putting it in front of the person who can move it. And not every problem is a nail. Software was my hammer for twenty years, and the best fix is sometimes a model in Python and sometimes a printed list at the service station.</p>
+                        <p><strong>At Cornell.</strong> Operations Management and Managerial Accounting, which both taught revenue management, gave me a restaurant's own math: seat-hours, prime cost and contribution margin.</p>
+                    </div>
+                </div>
 
-                    <div class="pillar">
-                        <h3>Leadership &amp; growth</h3>
-                        <p>An executive with empathy</p>
-                        <ul>
-                            <li><strong>People-first management</strong>Hiring practices and incentive programs that allow small independents to compete with big brands for talent.</li>
-                            <li><strong>Due diligence &amp; mergers</strong>Both sides of diligence, and merging teams, products, and technology.</li>
-                            <li><strong>Cross-team strategy</strong>Building strategy and consensus with leaders across the business.</li>
-                        </ul>
+                <div class="area">
+                    <div class="area-tag">
+                        <p class="area-name">Labor</p>
+                        <p class="area-sub">People management</p>
+                    </div>
+                    <div class="area-body">
+                        <h3>Winning people I couldn't outbid</h3>
+                        <p><strong>Where it comes from.</strong> As CTO of SevenFifty, a small hospitality-focused startup, I built a 35-person engineering, product and design team and led it through funding rounds, two acquisitions and the company's sale. Then I led a 60-plus person engineering org at Provi. Throughout, we hired software developers against the biggest, best-funded companies in tech, with no brand name and a fraction of their pay, and we kept them.</p>
+                        <p>I also worked alongside hospitality people every day. Elite hospitality professionals filled our operations roles, trading late nights for daytime hours, and they brought their service standards into the office. And when our CEO hired our first People Operations leader, I saw how much a team gains from a real balance between compliance and humanity.</p>
+                        <p><strong>What it gave me.</strong> An independent restaurant hiring against a hotel group, or any restaurant hiring against the gig economy, faces the same odds we did. What worked for us was respect for what people need: room to use their own judgment, and room to grow through the work itself. That's the service profit chain, and in practice it comes down to role design. A good role lines up what the person wants with what the business needs, plays to their strengths and accounts for their weaknesses. I want to bring that experience to building dynamic, supportive, positive workplaces that make work something to look forward to.</p>
+                        <p><strong>At Cornell.</strong> HR, Leadership &amp; Ethics and Management Communication put names and frameworks to what we'd learned by doing.</p>
+                    </div>
+                </div>
+
+                <div class="area area-meet">
+                    <div class="area-tag">
+                        <p class="area-name">All three</p>
+                        <p class="area-sub">Where they meet</p>
+                    </div>
+                    <div class="area-body">
+                        <h3>The gray areas in between</h3>
+                        <p>Every problem on this page touches all three. The guest defines the job to be done, profit says what getting it right is worth, and labor decides who on the team is best suited to do it. Where two of them meet you get guest value, productivity and service quality, and the gaps in between are where balls get dropped.</p>
+                        <p>Twenty years as an executive, an engineer and a people leader taught me to work in all three at once, and in the gray areas between them, where a problem can fall through because it belongs to everyone and no one.</p>
+                        <p><strong>At Cornell.</strong> The program teaches it the same way. With the service profit chain as its foundation, professors color outside the lines of their subjects. Operations and services marketing both taught service blueprinting. HR and leadership both taught role design. Operations and managerial accounting both taught revenue management.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Partners: consulting & advisory firms -->
-        <section id="partners" class="section section-alt">
+        <!-- Problems I want to work on next -->
+        <section id="problems" class="section">
             <div class="wrap">
                 <div class="section-head">
-                    <p class="section-label"><span class="idx">05</span>For consultancies</p>
+                    <p class="section-label"><span class="idx">03</span>Problems</p>
                     <div>
-                        <h2>A hospitality strategist who can also implement the fix</h2>
+                        <h2>Problems I want to work on next</h2>
                         <p class="lede">
-                            Hospitality advisory firms, asset managers, and integrators bring me in when an engagement needs someone who can diagnose the operation and implement the solution, whether that's process, people, or systems. You keep the client relationship. I deliver under your brand or alongside it.
+                            Some of these are new to me in F&amp;B operations, and some I&#x27;ve started on and want more time with. For each: what it tends to look like, how I&#x27;d start and the tools I&#x27;d reach for.
                         </p>
+                    </div>
+                </div>
+
+                <div class="problem-group">
+                    <div class="group-head"><h3 class="group-title">New to me</h3><p class="group-sub">I&#x27;ve solved variations of all of these in my prior career, but within hospitality I&#x27;ve only met them in coursework so far.</p></div>
+                    <div class="sprints">
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">01</span></div>
+                        <h3>Roles and incentives that pull against each other</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>A team paid in a way that rewards one thing while the floor needs another, two roles that each think a task belongs to the other, or the least experienced people juggling the most decisions at once.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Write down what each role is actually measured and paid on, then put it beside what the shift needs from them. Then ask the people in each role where they&#x27;re strong and where they struggle.</dd></div>
+                            <div><dt>Tools</dt><dd>Role definitions, a review of the tip pool, service charge or incentive, a simple scoreboard the team can see, and what I&#x27;ve learned in HR and labor coursework.</dd></div>
+                            <div><dt>Prior experience</dt><dd>Years managing software teams of up to 60 people, where I designed roles and incentives to hire and keep good people.</dd></div>
+                            <div><dt>Coursework</dt><dd>Operations Management, HR Management and Leadership &amp; Ethics.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Roles and incentives that pull against each other">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">02</span></div>
+                        <h3>Schedules that don&#x27;t match the business</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>A full crew on a slow Tuesday, a short one on a slammed Saturday, and overtime nobody planned.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Lay a few months of sales and covers by hour beside the schedule and the time punches.</dd></div>
+                            <div><dt>Tools</dt><dd>A demand forecast by daypart, labor as a share of sales by hour, the scheduling tool already in place, and the local fair workweek rules on notice and changes.</dd></div>
+                            <div><dt>Prior experience</dt><dd>Productivity estimates laid against product roadmaps to create annual hiring budgets.</dd></div>
+                            <div><dt>Coursework</dt><dd>Operations Management, HR Management, Tactics and Strategies for Restaurant Management and Machine Learning for Business.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Schedules that don&#x27;t match the business">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">03</span></div>
+                        <h3>Prep, pars and waste</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>The kitchen runs out of something by 8 on Friday and throws the same item away on Tuesday.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Pull a few months of item sales by day and set them beside prep and waste logs.</dd></div>
+                            <div><dt>Tools</dt><dd>POS item history, prep and waste logs, a Python forecast from my templates, using day of week, weather and reservation counts, and pars written in the units the kitchen actually uses (pounds, pans).</dd></div>
+                            <div><dt>Prior experience</dt><dd>Built trading systems at a hedge fund: daily, multi-billion-dollar trade signals for finance professionals, as reliable and accurate as the money they moved.</dd></div>
+                            <div><dt>Coursework</dt><dd>Operations Management and Machine Learning for Business.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Prep, pars and waste">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">04</span></div>
+                        <h3>Numbers that arrive too late to act on</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>The P&amp;L shows up weeks after the month closes, and by then labor has run over for a month.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Ask which two or three numbers would actually change a manager&#x27;s decision, and how soon they&#x27;d need them.</dd></div>
+                            <div><dt>Tools</dt><dd>Prime cost by week, budget against actual variance, SQL and Python to pull it together, and a simple dashboard in whatever BI tool fits.</dd></div>
+                            <div><dt>Prior experience</dt><dd>Years of product management at SevenFifty, building depletions, sales rep activity and ecommerce reporting for our customers. Customer interviews built empathy for what they needed and set the criteria for success.</dd></div>
+                            <div><dt>Coursework</dt><dd>Managerial Accounting.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Numbers that arrive too late to act on">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">05</span></div>
+                        <h3>Technology that doesn&#x27;t fit the way the team works</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>A new system the team quietly works around, or three systems that don&#x27;t talk to each other.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Map the workflow first and look at software second.</dd></div>
+                            <div><dt>Tools</dt><dd>Workflow mapping, a comparison with no vendor to sell, and a phased rollout a busy team can absorb.</dd></div>
+                            <div><dt>Prior experience</dt><dd>Managing SevenFifty&#x27;s own internal toolset, I learned to choose systems like a procurement manager: jobs to be done, supplier viability, total cost of ownership and gap analysis. And as a software engineer deeply familiar with how these systems are built, I can spot an overpromise from a mile away.</dd></div>
+                            <div><dt>Coursework</dt><dd>Operations Management and Services Marketing.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Technology that doesn&#x27;t fit the way the team works">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    </div>
+                </div>
+                <div class="problem-group">
+                    <div class="group-head"><h3 class="group-title">Ones I want more time with</h3><p class="group-sub">I started on each of these in the work above, and I can already tell I&#x27;ve only scratched the surface of what&#x27;s possible.</p></div>
+                    <div class="sprints">
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">06</span></div>
+                        <h3>Service that stalls on the busiest nights</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>Tables sit dirty while guests wait at the host stand, tickets bunch up at the pass, and the room loses a turn on exactly the nights it can least afford to.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Spend a few shifts watching, map who hands what to whom, and time each step from seating to check close.</dd></div>
+                            <div><dt>Tools</dt><dd>A service blueprint, time studies, the timestamps already sitting in the POS and the reservation system (OpenTable, Resy), a constraints lens to find the one step everything else waits on, and revenue per available seat-hour to show what a lost turn costs.</dd></div>
+                            <div><dt>Where I've met it</dt><dd>On the floor this summer (the turn time work above), and in Operations Management at Cornell.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Service that stalls on the busiest nights">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">07</span></div>
+                        <h3>Information that doesn&#x27;t reach the person who needs it</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>The host knows it&#x27;s an anniversary and the server finds out when the guest mentions it. An allergy gets typed into one screen and never shows up on another.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Follow one piece of information from where it&#x27;s captured to where it&#x27;s needed, and note every place it can drop.</dd></div>
+                            <div><dt>Tools</dt><dd>An information flow map, the systems the team already has (set up to pass the right field along), and sometimes a piece of paper.</dd></div>
+                            <div><dt>Where I've met it</dt><dd>The guest notes fix this summer, and my years building software at SevenFifty, where most of the work was getting the right data to the right person.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Information that doesn&#x27;t reach the person who needs it">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">08</span></div>
+                        <h3>Recipe, menu and beverage costing</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>Recipe costs that haven&#x27;t moved since the last vendor price change, a cocktail list nobody has costed, or a zero-proof list priced as an afterthought while more guests skip alcohol.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Get every recipe into one place with current invoice prices, then look at margin and popularity together.</dd></div>
+                            <div><dt>Tools</dt><dd>Meez or whatever recipe system is already there, Restaurant365 or the invoices themselves, and menu engineering across food, wine, cocktails and zero-proof drinks.</dd></div>
+                            <div><dt>Where I've met it</dt><dd>The bar costing project this summer, Managerial Accounting at Cornell, and WSET Level 2.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Recipe, menu and beverage costing">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="sprint">
+                        <div class="sprint-meta"><span class="n">09</span></div>
+                        <h3>Not knowing who your regulars are</h3>
+                        <dl class="spec">
+                            <div><dt>Looks like</dt><dd>A guest who comes in every other week gets treated like a first-timer.</dd></div>
+                            <div><dt>How I'd start</dt><dd>Look at what the reservation and POS data already say about who comes back, how often, and what they spend.</dd></div>
+                            <div><dt>Tools</dt><dd>Reservation and POS records joined into one guest history, then SQL, Python and my segmentation templates for recency, frequency and spend.</dd></div>
+                            <div><dt>Where I've met it</dt><dd>The guest notes fix this summer, where regulars were flagged in OpenTable but servers never saw it, and Machine Learning for Business at Cornell.</dd></div>
+                        </dl>
+                        <a href="#diagnostic" class="text-link" data-problem="Not knowing who your regulars are">Tell me about yours <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- How it works -->
+        <section id="how" class="section section-alt">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="section-label"><span class="idx">04</span>How it works</p>
+                    <div>
+                        <h2>What I'm offering, and what I'm asking</h2>
                     </div>
                 </div>
 
                 <div class="partner-grid">
                     <div class="pillar">
-                        <h3>How we can work together</h3>
+                        <h3>What you get</h3>
                         <ul>
-                            <li><strong>White-label subcontract</strong>I deliver under your firm's brand, inside your engagement team and reporting cadence.</li>
-                            <li><strong>Co-branded specialist</strong>I join client meetings as your hospitality operations and technology specialist.</li>
-                            <li><strong>Referral</strong>You hand off work outside your scope, and I report back to you on progress.</li>
+                            <li>Someone who will watch a few shifts, ask a lot of questions and do the unglamorous counting.</li>
+                            <li>A short written plan for one problem: what's going on, what to try first, and how we'll know whether it worked.</li>
+                            <li>Help putting the first change in place, alongside your team, not instead of them.</li>
+                            <li>An honest read afterwards, including when the change didn't do what we hoped.</li>
                         </ul>
                     </div>
                     <div class="pillar">
-                        <h3>Where I plug in</h3>
+                        <h3>What I ask in return</h3>
                         <ul>
-                            <li><strong>Diligence &amp; turnarounds</strong>Fast operational assessments of prime cost, labor, service flow, and the tech stack. I've been through funding, acquisition, and sale diligence from the inside.</li>
-                            <li><strong>Implementation</strong>The process, incentive, or systems work that turns your recommendations into results.</li>
-                            <li><strong>Tech stack advisory</strong>Vendor-agnostic assessments, selections, and cutover plans for your hotel and F&amp;B clients.</li>
+                            <li>Access to the people and the data the problem touches, and some of your managers' time.</li>
+                            <li>Honesty about what's really going on, including the parts that don't look good.</li>
+                            <li>Permission to write the project up afterwards, with names left off unless you tell me otherwise.</li>
                         </ul>
                     </div>
                     <div class="pillar">
-                        <h3>Terms that make it easy</h3>
+                        <h3>What I'm not</h3>
                         <ul>
-                            <li><strong>Your paper</strong>I work under your MSA, NDA, and client confidentiality terms, and sign a mutual non-solicit.</li>
-                            <li><strong>Predictable pricing</strong>Fixed-fee engagements, or a partner day rate from $2,000 for blended teams.</li>
-                            <li><strong>Clean handoff</strong>Documented processes, configurations, and code your team or your client can own afterward.</li>
+                            <li>I'm not a firm. Par/Ex is one person, and I do every project myself.</li>
+                            <li>I haven't run a restaurant or a hotel department. I've worked one summer on a restaurant floor and spent twenty years building software and teams.</li>
+                            <li>I won't call a change a success if we didn't measure it.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="partner-cta">
-                    <p>Have a client engagement this quarter that needs hospitality operations and implementation depth?</p>
-                    <a href="#diagnostic" class="btn btn-primary" data-segment="Consulting / Advisory Firm (Partnership)" data-sprint="Partnership / Subcontract Engagement">Discuss a partnership <span class="arrow" aria-hidden="true">→</span></a>
+                    <p>Free for the first project. After that, a small fee we agree on together.</p>
+                    <a href="#diagnostic" class="btn btn-primary">Tell me about a problem <span class="arrow" aria-hidden="true">→</span></a>
                 </div>
             </div>
         </section>
 
-        <!-- Diagnostic / contact -->
+        <!-- For consultancies -->
+        <section id="partners" class="section section-alt">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="section-label"><span class="idx">05</span>For consultancies</p>
+                    <div>
+                        <h2>If you run a consultancy</h2>
+                        <p class="lede">
+                            If you're working on a hospitality engagement and could use another pair of hands, I'd like to join as an extra analyst or a floor observer, for little or no cost. I can bring Python and SQL, software and vendor evaluation, and time on site watching service.
+                        </p>
+                        <p class="lede">
+                            The client relationship stays yours. I work under your NDA and your confidentiality terms, and I won't write anything up without your say.
+                        </p>
+                        <div class="actions section-actions">
+                            <a href="#diagnostic" class="btn btn-primary" data-segment="Consultancy or advisory firm">Talk about a project <span class="arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get in touch -->
         <section id="diagnostic" class="section">
             <div class="wrap">
                 <div class="section-head">
-                    <p class="section-label"><span class="idx">06</span>Get started</p>
+                    <p class="section-label"><span class="idx">06</span>Get in touch</p>
                     <div></div>
                 </div>
 
                 <div class="contact">
                     <div>
-                        <h2>Book a 20-minute operations diagnostic</h2>
+                        <h2>Tell me about a problem</h2>
                         <p class="lede">
-                            Share a few details about your operation and the challenge you’re facing. We’ll talk through where process, incentives, people, or systems could make the biggest difference, and what to tackle first.
+                            Tell me what's going on and where it shows up. If it's one I can learn from and help with, I'll reply within one business day to set up a short call.
                         </p>
-                        <ol class="steps">
-                            <li>Tell me about your operation and its biggest challenge.</li>
-                            <li>I’ll reply within one business day to schedule a 20-minute call.</li>
-                            <li>You get a clear view of where to start for the fastest ROI.</li>
-                        </ol>
-                        <!--<p class="contact-alt" data-config-show="calendar" hidden>Prefer to pick a time yourself? <a href="#" class="text-link" data-config-href="calendar">Book directly <span class="arrow" aria-hidden="true">→</span></a></p>-->
                     </div>
 
                     <div class="form-panel">
@@ -790,37 +914,38 @@
                                     <input type="text" id="name" name="name" required autocomplete="name" placeholder="Alex Rivera">
                                 </div>
                                 <div>
-                                    <label for="email">Work email</label>
-                                    <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@company.com">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
                                 </div>
                                 <div>
-                                    <label for="segment">Organization segment</label>
+                                    <label for="segment">Where you work</label>
                                     <select id="segment" name="segment">
-                                        <option value="Multi-Unit F&amp;B Group (3-15+ Units)">Multi-unit F&amp;B group (3–15+ units)</option>
-                                        <option value="Boutique Hotel / Resort Operator">Boutique hotel / resort operator</option>
-                                        <option value="Hospitality Tech Startup (Series A/B)">Hospitality tech startup (Series A/B)</option>
-                                        <option value="Hospitality Advisory / Asset Management">Hospitality advisory / asset management</option>
-                                        <option value="Consulting / Advisory Firm (Partnership)">Consulting firm: partnership / subcontract</option>
+                                        <option value="Independent restaurant">Independent restaurant</option>
+                                        <option value="Restaurant group">Restaurant group</option>
+                                        <option value="Hotel or resort F&amp;B">Hotel or resort F&amp;B</option>
+                                        <option value="Hospitality tech company">Hospitality tech company</option>
+                                        <option value="Consultancy or advisory firm">Consultancy or advisory firm</option>
+                                        <option value="Something else">Something else</option>
                                     </select>
                                 </div>
                                 <div>
-                                    <label for="sprint-select">Primary area of interest</label>
-                                    <select id="sprint-select" name="sprint-select">
-                                        <option value="Prime Cost Snapshot (1-week audit)">Prime Cost Snapshot (1-week audit)</option>
-                                        <option value="Founding Client Program">Founding client program</option>
-                                        <option value="Partnership / Subcontract Engagement">Partnership / subcontract engagement</option>
-                                        <option value="Service Flow &amp; Incentive Design">Service flow &amp; incentive design</option>
-                                        <option value="Prep, Par &amp; Waste">Prep, par &amp; waste</option>
-                                        <option value="Multi-Unit Reporting &amp; Prime Cost Visibility">Multi-unit reporting &amp; prime cost</option>
-                                        <option value="Guest Insight &amp; Retention">Guest insight &amp; retention</option>
-                                        <option value="Tech Stack Assessment &amp; Vendor Strategy">Tech stack assessment &amp; vendor strategy</option>
-                                        <option value="Fractional CTO / Hospitality Tech Advisory">Fractional CTO / hospitality tech advisory</option>
-                                        <option value="Something Else">Something else</option>
+                                    <label for="problem">Which problem is closest</label>
+                                    <select id="problem" name="problem">
+                                        <option value="Service that stalls on the busiest nights">Service that stalls on the busiest nights</option>
+                                        <option value="Information that doesn&#x27;t reach the person who needs it">Information that doesn&#x27;t reach the person who needs it</option>
+                                        <option value="Roles and incentives that pull against each other">Roles and incentives that pull against each other</option>
+                                        <option value="Schedules that don&#x27;t match the business">Schedules that don&#x27;t match the business</option>
+                                        <option value="Prep, pars and waste">Prep, pars and waste</option>
+                                        <option value="Recipe, menu and beverage costing">Recipe, menu and beverage costing</option>
+                                        <option value="Numbers that arrive too late to act on">Numbers that arrive too late to act on</option>
+                                        <option value="Technology that doesn&#x27;t fit the way the team works">Technology that doesn&#x27;t fit the way the team works</option>
+                                        <option value="Not knowing who your regulars are">Not knowing who your regulars are</option>
+                                        <option value="Something else">Something else</option>
                                     </select>
                                 </div>
                                 <div class="full">
-                                    <label for="notes">Your operation &amp; biggest challenge</label>
-                                    <textarea id="notes" name="notes" rows="5" required placeholder="e.g. 7 units on Toast + 7shifts. We’re full on weekends but can’t turn tables fast enough, and prime cost reports arrive weeks late."></textarea>
+                                    <label for="notes">What's going on</label>
+                                    <textarea id="notes" name="notes" rows="5" required placeholder="e.g. We're full on Fridays but tables sit dirty while people wait at the door."></textarea>
                                 </div>
                                 <!-- Lead attribution: filled by script from UTM params / referrer -->
                                 <input type="hidden" name="utm_source">
@@ -831,16 +956,16 @@
                                 <input type="hidden" name="landing_page">
                                 <input type="hidden" name="cta">
                                 <div class="full">
-                                    <button type="submit" class="btn btn-primary btn-block">Request diagnostic session</button>
+                                    <button type="submit" class="btn btn-primary btn-block">Send</button>
                                 </div>
                             </div>
                         </form>
 
                         <div id="form-confirmation" class="confirm" hidden>
                             <span class="check" aria-hidden="true">✓</span>
-                            <h3>Diagnostic request received</h3>
-                            <p id="confirmation-text">Thanks — I’ll be in touch within one business day to schedule your session.</p>
-                            <button type="button" id="reset-form">Send another inquiry</button>
+                            <h3>Got it, thanks.</h3>
+                            <p id="confirmation-text">I'll reply within one business day.</p>
+                            <button type="button" id="reset-form">Send another</button>
                         </div>
                     </div>
                 </div>
@@ -853,36 +978,138 @@
             <div class="footer-top">
                 <div>
                     <span class="brand-mark">Par<span>/</span>Ex Analytics</span>
-                    <p class="footer-tag">Hospitality operations, untangled: people, process &amp; technology.</p>
+                    <p class="footer-tag">Real problems, told at their real size.</p>
                 </div>
                 <nav class="footer-nav" aria-label="Footer">
-                    <a href="#sprints">Engagements</a>
-                    <a href="#work">Case studies</a>
-                    <a href="#estimator">Estimator</a>
+                    <a href="#work">What I've done</a>
+                    <a href="#problems">Problems</a>
+                    <a href="#how">How it works</a>
                     <a href="#credentials">About</a>
                     <a href="#partners">For consultancies</a>
-                    <a href="#diagnostic">Contact</a>
+                    <a href="#diagnostic">Get in touch</a>
                 </nav>
             </div>
             <p class="fine">
-                &copy; 2026 Par/Ex Analytics. Briefs marked Client work describe real engagements, anonymized, with results as measured. Briefs marked Illustrative are reference approaches with benchmarks modeled on standard industry unit economics.
+                &copy; 2026 Par/Ex Analytics.
             </p>
         </div>
     </footer>
 
-    <!-- Case study reader -->
-    <dialog id="reader" class="reader" aria-labelledby="reader-title">
+    <!-- Brief stories (pop-ups) -->
+    <dialog id="story-occasions" class="reader story" aria-labelledby="story-occasions-title">
         <div class="reader-inner">
             <div class="reader-head">
-                <span id="reader-meta"></span>
+                <span><strong>01 · Information flow</strong> · On the floor, summer 2026</span>
                 <button type="button" class="reader-close" data-close aria-label="Close">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
                 </button>
             </div>
-            <div id="reader-body" class="reader-body" tabindex="-1" autofocus></div>
+            <div class="reader-body" tabindex="-1" autofocus>
+                <header class="story-header">
+                    <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="20" height="24" rx="2"/><rect x="11" y="3" width="10" height="5" rx="1.5"/><polygon points="16.00,10.40 17.12,13.46 20.37,13.58 17.81,15.59 18.70,18.72 16.00,16.90 13.30,18.72 14.19,15.59 11.63,13.58 14.88,13.46"/><path d="M10 22h12M10 25.5h8"/></svg></span>
+                    <div><h2 id="story-occasions-title" class="reader-title">Guest notes that never reached the server</h2>
+                    <p class="lede">Regulars got treated like first-timers, and birthdays took more than one nudge from the table. A printed list of guest notes at every service station fixed it, with no new software.</p></div>
+                </header>
+                <section><h4>The flow</h4><div class="flow">
+<div class="flow-row"><span class="flow-label">Before</span><ol class="flow-steps"><li>Guest notes in OpenTable</li><li>Host seats the party</li><li>Host hunts for the server</li><li class="bad">Missed on busy nights</li></ol></div>
+<div class="flow-row"><span class="flow-label">After</span><ol class="flow-steps"><li>Guest notes in OpenTable</li><li>Printed list at every station</li><li>Server checks own tables</li><li class="good">Host stays at the stand</li></ol></div>
+                </div></section>
+                <section><h4>Fields and frameworks</h4><ul class="lens"><li><div class="lens-name"><span class="lens-field">Services marketing</span><strong>Service blueprint</strong></div><p>Mapped the handoff from reservation to host to server, and found the step where guest notes fell between roles.</p></li><li><div class="lens-name"><span class="lens-field">Services marketing</span><strong>Gaps model of service quality</strong></div><p>The restaurant knew what the guest wanted. The server just didn't have it. That's a delivery gap, not a knowledge gap.</p></li><li><div class="lens-name"><span class="lens-field">Information systems</span><strong>Information at the point of use</strong></div><p>Put the data where the decision happens before reaching for an integration.</p></li></ul></section>
+                <section><h4>The story</h4><div class="story-text"><p>A regular sits down and gets treated like a first-timer. A birthday table has to remind us more than once before the candle comes out. At our restaurant, all of it was right there in OpenTable: who was a regular, and what they were celebrating. The servers just never looked at OpenTable. They worked from the Aloha POS.</p><p>Tables weren't assigned to servers ahead of time, to stay flexible with heavy walk-in traffic. So the only bridge was the host, who had to seat the party, find the right server and pass the word along. On slow nights that worked. On busy nights it got missed.</p><p>The obvious fix was an integration. We skipped it. Servers got more access to OpenTable, and before each service we printed the night's guest notes, regulars and occasions included, and posted them at every service station, next to the Aloha terminals and the water pitchers, where servers stop all night.</p></div></section>
+                <section><h4>How we measured it</h4><dl class="spec measures"><div><dt>Servers using the list</dt><dd>Watched on the floor: servers checked it for their own tables. Seen, not counted.</dd></div><div><dt>Hosts at the stand</dt><dd>Hosts stopped leaving the stand to relay guest notes.</dd></div><div><dt>Guest ratings</dt><dd>The OpenTable rating rose 0.3 over the same period. Plenty else changed too, so I don't claim it.</dd></div><div><dt>What I'd add next time</dt><dd>A tick box beside each note on the printout, to count how many tables were acknowledged, before and after.</dd></div></dl></section>
+                <section><h4>What I took from it</h4><p class="story-lesson">Not every information silo needs an integration. Sometimes the fix is putting the information where people already look.</p></section>
+            </div>
             <div class="reader-foot">
-                <span id="reader-foot-label">Par/Ex Analytics · Illustrative brief</span>
-                <a href="#diagnostic" class="btn btn-primary btn-sm" data-close>Discuss a similar project <span class="arrow" aria-hidden="true">→</span></a>
+                <span>From my summer 2026 internship</span>
+                <a href="#diagnostic" class="btn btn-primary btn-sm" data-close data-problem="Information that doesn&#x27;t reach the person who needs it">Tell me about a similar problem <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+        </div>
+    </dialog>
+    <dialog id="story-turns" class="reader story" aria-labelledby="story-turns-title">
+        <div class="reader-inner">
+            <div class="reader-head">
+                <span><strong>02 · Roles and incentives</strong> · On the floor, summer 2026</span>
+                <button type="button" class="reader-close" data-close aria-label="Close">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+            <div class="reader-body" tabindex="-1" autofocus>
+                <header class="story-header">
+                    <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="18" r="10"/><path d="M16 18v-6M13 4h6M16 4v4M24.5 9.5l2-2"/></svg></span>
+                    <div><h2 id="story-turns-title" class="reader-title">Turning tables faster on sold-out nights</h2>
+                    <p class="lede">Sold-out weekends were losing time to dirty tables. Handing resets to the hosts, the role with attention to spare, added up to 10% more covers on those nights.</p></div>
+                </header>
+                <section><h4>The flow</h4><div class="flow">
+<div class="flow-row"><span class="flow-label">Before</span><ol class="flow-steps"><li>Party leaves</li><li>Table waits for a busy server assistant</li><li>Nobody sees the clock</li><li class="bad">A turn lost on sold-out nights</li></ol></div>
+<div class="flow-row"><span class="flow-label">After</span><ol class="flow-steps"><li>Party leaves</li><li>“Needs bussing” clock starts</li><li>A host resets the table</li><li class="good">One owner, no race for the table</li></ol></div>
+                </div></section>
+                <section><h4>Fields and frameworks</h4><ul class="lens"><li><div class="lens-name"><span class="lens-field">Operations management</span><strong>Capacity and bottlenecks</strong></div><p>On a sold-out night the table is the constrained resource, and every minute it sits dirty is capacity lost.</p></li><li><div class="lens-name"><span class="lens-field">Revenue management</span><strong>Seat-hours as inventory (RevPASH)</strong></div><p>When demand exceeds seats, a faster reset sells more seat-hours. When it doesn't, it sells nothing.</p></li><li><div class="lens-name"><span class="lens-field">Organizational behavior</span><strong>Job design and coordination</strong></div><p>One clear owner for the reset, given to the role with the fewest competing demands. Sharing it across roles mid-rush meant races and wasted starts.</p></li></ul></section>
+                <section><h4>The story</h4><div class="story-text"><p>Friday and Saturday nights were sold out, and we were still turning people away. That made every minute a table sat dirty between parties lost revenue.</p><p>Resetting tables was the server assistants' job, and nobody on the floor could see how long it took. The data already existed: OpenTable timestamps every table's status. I defined turn time as the minutes a table spends in OpenTable's “needs bussing” state.</p><p>We weighed two fixes. One was to show the server assistants the number and make a game of driving it down, and they were excited about it. The other was to hand resets to the hosts, who usually had only one or two things competing for their attention. Splitting the job between both roles was out: with everyone busy and no easy way to talk mid-rush, people raced for the same table or got pulled away after starting one that didn't need them.</p><p>The server assistants were the more natural fit, but the hosts were the simpler change, so the hosts took it. That left one of the problems I found this summer unsolved: server assistants, among the least experienced people on the floor, had to choose between as many as eight things at any moment, while hosts had one or two.</p><p>We were fairly sure the fuller fix was a few simpler numbers they could count for themselves: trays waiting in the polishing backlog, and the time of night for running dishes and turning tables. Each would get a threshold they'd help define, even if we tweaked it daily to that night's reservation count. It went on the backlog.</p></div></section>
+                <section><h4>How we measured it</h4><dl class="spec measures"><div><dt>Turn time</dt><dd>Minutes each table sat in OpenTable's “needs bussing” state, averaged across the night.</dd></div><div><dt>Covers on sold-out nights</dt><dd>Up to 10% more on Fridays and Saturdays, against the prior baseline.</dd></div><div><dt>Off-peak nights, as a check</dt><dd>No change, which is what you'd expect if the gain came from turning tables faster rather than from more demand.</dd></div></dl></section>
+                <section><h4>What I took from it</h4><p class="story-lesson">One clear owner beat a shared job. On paper the task belonged to the server assistants, but in the moment the hosts had the attention to spare.</p></section>
+            </div>
+            <div class="reader-foot">
+                <span>From my summer 2026 internship</span>
+                <a href="#diagnostic" class="btn btn-primary btn-sm" data-close data-problem="Roles and incentives that pull against each other">Tell me about a similar problem <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+        </div>
+    </dialog>
+    <dialog id="story-dishpit" class="reader story" aria-labelledby="story-dishpit-title">
+        <div class="reader-inner">
+            <div class="reader-head">
+                <span><strong>03 · Process and people</strong> · On the floor, summer 2026</span>
+                <button type="button" class="reader-close" data-close aria-label="Close">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+            <div class="reader-body" tabindex="-1" autofocus>
+                <header class="story-header">
+                    <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="16" cy="9" rx="11" ry="3.5"/><path d="M5 9v3a11 3.5 0 0 0 22 0V9M5 15.5a11 3.5 0 0 0 22 0M5 19v3a11 3.5 0 0 0 22 0v-3"/></svg></span>
+                    <div><h2 id="story-dishpit-title" class="reader-title">Keeping the dish pit from overflowing</h2>
+                    <p class="lede">A sorting protocol doubled what the dish pit could hold. Making it stick at the rush was the harder lesson.</p></div>
+                </header>
+                <section><h4>The flow</h4><div class="flow">
+<div class="flow-row"><span class="flow-label">Before</span><ol class="flow-steps"><li>Plates dropped in any order</li><li>Mixed pile fills the space</li><li>Pit overflows</li><li class="bad">Service stalls</li></ol></div>
+<div class="flow-row"><span class="flow-label">After</span><ol class="flow-steps"><li>Like stacked with like</li><li>Bulky kitchenware kept apart</li><li>Twice the plates fit</li><li class="good">Pit keeps up, when followed</li></ol></div>
+                </div></section>
+                <section><h4>Fields and frameworks</h4><ul class="lens"><li><div class="lens-name"><span class="lens-field">Operations management</span><strong>Theory of constraints</strong></div><p>Exploit the constraint before you elevate it: get more out of the dish pit's space before adding people or equipment.</p></li><li><div class="lens-name"><span class="lens-field">Change management</span><strong>Unfreeze, change, refreeze (Lewin)</strong></div><p>The new habit took hold on slow nights but never refroze, so it melted at the rush.</p></li><li><div class="lens-name"><span class="lens-field">Organizational behavior</span><strong>Role design</strong></div><p>People avoid work they fear will define their job. That's a design problem, not a discipline problem.</p></li></ul></section>
+                <section><h4>The story</h4><div class="story-text"><p>The dish pit is where the front and back of house meet, and on busy nights it overflowed. Dishes weren't consistently sorted, and bulky kitchenware went in with everything else, so the space waiting for the dishwasher filled fast. When it overflowed, service ground to a halt, and the pile risked breakage, spills, injuries and liability.</p><p>We set a more specific protocol for dropping off dishes: like stacked with like, and bulky kitchenware kept separate. When it was followed, the same space held at least twice as many plates.</p><p>Getting many people to change a habit, servers and server assistants included, was the hard part. On slow nights people were careful. Once it got busy, old habits came back, and plates landed unsorted and unscraped. Stress was part of it. A bigger part, I think, was how the dish pit was seen. People looked down on it, and some worried that if they took on that work, they'd be stuck with it, or even moved into a role they didn't want.</p><p>That worry didn't apply to me. With a career behind me, I had nothing to prove about which jobs were beneath me, and I saw the dish pit as crucial to the restaurant's throughput. On busy nights I made it my priority: I stood there, kept it moving and pitched in when it needed hands. The GM appreciated having someone willing to think critically about it and get their hands dirty.</p></div></section>
+                <section><h4>How we measured it</h4><dl class="spec measures"><div><dt>Space before overflow</dt><dd>Plates the pit could hold waiting for the dishwasher: at least twice as many when the protocol was followed.</dd></div><div><dt>Whether it stuck</dt><dd>Followed on slow nights. On busy nights it held because I was standing there, not on its own.</dd></div><div><dt>What I'd add next time</dt><dd>Spot checks of how many drop-offs were sorted at peak, overflow incidents per shift, and breakage.</dd></div></dl></section>
+                <section><h4>What I'd do differently</h4><p class="story-text">Doing the work myself kept the pit moving, but it didn't change the habit. I'd spend less of that time doing the work and more experimenting with ways to change the behavior, including how the dish pit is seen.</p></section>
+                <section><h4>What I took from it</h4><p class="story-lesson">A better process only holds under pressure if people don't fear it will define their job. That's a role design problem, not a training one.</p></section>
+            </div>
+            <div class="reader-foot">
+                <span>From my summer 2026 internship</span>
+                <a href="#diagnostic" class="btn btn-primary btn-sm" data-close data-problem="Service that stalls on the busiest nights">Tell me about a similar problem <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+        </div>
+    </dialog>
+    <dialog id="story-bar" class="reader story" aria-labelledby="story-bar-title">
+        <div class="reader-inner">
+            <div class="reader-head">
+                <span><strong>04 · Cost, process and people</strong> · Internship project, summer 2026</span>
+                <button type="button" class="reader-close" data-close aria-label="Close">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+            <div class="reader-body" tabindex="-1" autofocus>
+                <header class="story-header">
+                    <span class="story-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h20c0 5.5-4.5 9-10 9S6 14.5 6 9z"/><path d="M16 18v8M11 27h10M20 9l4-6"/><circle cx="20" cy="9" r="1.6"/></svg></span>
+                    <div><h2 id="story-bar-title" class="reader-title">Costing the bar program across three restaurants</h2>
+                    <p class="lede">Costing every cocktail at three restaurants exposed inconsistent recipes, and bartenders' creativity with nowhere useful to go. The fix is a plan, not yet rolled out.</p></div>
+                </header>
+                <section><h4>The flow</h4><div class="flow">
+<div class="flow-row"><span class="flow-label">Before</span><ol class="flow-steps"><li>Bartenders improvise house recipes</li><li>Costs don't hold</li><li>Specials sell out</li><li class="bad">Then disappear</li></ol></div>
+<div class="flow-row proposed"><span class="flow-label">Proposed</span><ol class="flow-steps"><li>Standard batch recipes</li><li>Set time to create</li><li>Specials measured</li><li class="good">Winners join the core list</li></ol></div>
+                </div></section>
+                <section><h4>Fields and frameworks</h4><ul class="lens"><li><div class="lens-name"><span class="lens-field">Managerial accounting</span><strong>Standard costing</strong></div><p>A standard recipe and cost for every drink, so a cost or a variance actually means something.</p></li><li><div class="lens-name"><span class="lens-field">Organizational behavior</span><strong>Employee voice and autonomy</strong></div><p>Ask the people who make the drinks before standardizing them, and give their judgment a better outlet than freelancing the house recipe.</p></li><li><div class="lens-name"><span class="lens-field">Menu engineering</span><strong>Popularity and contribution margin</strong></div><p>Judge a special on how well it sells and what it earns before it gets a spot on the core list.</p></li></ul></section>
+                <section><h4>The story</h4><div class="story-text"><p>The group already used Meez to standardize and cost kitchen recipes, but its beverage programs weren't in it, so nobody had a reliable cost or margin for a cocktail. I entered the batch and individual cocktail recipes for three locations, with every ingredient priced from the invoices in Restaurant365.</p><p>The costing surfaced inconsistencies in how the syrups, tinctures and cocktails themselves were being made. So I asked the bartenders why. I wanted to keep whatever was driving it, to learn whether they had any measure of what worked (like how guests reacted to different heat levels in the habanero tincture), and to have them feel they'd shaped the new system rather than had it imposed on them. They shrugged.</p><p>The manager and I concluded it was personal expression: a way to use their own judgment in work that's otherwise regimented and repetitive. Their occasional specials sold out fast, but they never quite found the time to make them regularly, and there was no process for moving a hit into rotation or onto the core list.</p><p>My written plan: standard batch recipes that managers and bartenders agree on, and a better outlet for that judgment. The GM would set aside time for the bar team to create new drinks, either a share of their hours or two sessions a month, with an SOP for regular specials and for promoting the best to the core list. The internship ended before any of it rolled out.</p></div></section>
+                <section><h4>How I'd measure it</h4><dl class="spec measures"><div><dt>Costing (done)</dt><dd>Batch and individual cocktail recipes for three locations in Meez, each with a cost and margin.</dd></div><div><dt>Recipe consistency</dt><dd>Actual against theoretical usage from inventory counts, and pour cost against the standard recipe.</dd></div><div><dt>Specials</dt><dd>Units sold per shift, how fast each batch sells out, and margin from the Meez cost.</dd></div><div><dt>Guest response</dt><dd>What guests tell servers and bartenders, like reactions to the habanero heat, and drink mentions in reviews.</dd></div><div><dt>Promotion to the core list</dt><dd>A special earns a spot when it ranks high on both popularity and margin against the current list, and clears a quality bar the team agrees on.</dd></div><div><dt>The bar team</dt><dd>Specials proposed each month, and whether core drinks stay on recipe.</dd></div></dl></section>
+                <section><h4>What I took from it</h4><p class="story-lesson">The inconsistent drinks weren't carelessness. They were judgment looking for an outlet, and giving it a better one makes consistency easier to ask for.</p></section>
+            </div>
+            <div class="reader-foot">
+                <span>A plan, not yet rolled out</span>
+                <a href="#diagnostic" class="btn btn-primary btn-sm" data-close data-problem="Recipe, menu and beverage costing">Tell me about a similar problem <span class="arrow" aria-hidden="true">→</span></a>
             </div>
         </div>
     </dialog>
@@ -897,387 +1124,13 @@
             // calendar: ''    // e.g. a Cal.com / Calendly 20-min booking link
         };
 
-        // --- 1. Case Studies Data ---
-        const publications = [
-            {
-                id: 'prep-forecasting',
-                type: 'CASE STUDY',
-                category: 'kitchen',
-                categoryLabel: 'KITCHEN & PURCHASING',
-                readTime: '5 MIN READ',
-                title: 'How Demand Forecasting Can Cut Prep Variance Across a Multi-Unit Kitchen',
-                subtitle: 'An approach to replacing static par sheets with a demand model built on POS sales, local weather, and day-of-week patterns, illustrated with an 8-unit fast-casual example.',
-                headlineMetric: '-3.4% COGS Variance',
-                secondaryMetric: '$4,200 / Unit / Mo Recovered',
-                tags: ['Python', 'Time-Series ML', 'Toast POS', 'Food Waste'],
-                context: 'An expanding 8-unit fast-casual group sought to optimize high-volume protein prep and eliminate peak weekend stockouts. The approach replaces historical 4-week static averages with an automated multi-factor model factoring in weather shifts, local university calendars, and catering spikes.',
-                architecture: [
-                    'Ingested 18 months of granular item-level Toast POS modifier logs into a unified PostgreSQL schema.',
-                    'Enriched historical timestamps with NOAA weather features (precipitation, temperature delta) and local event flags.',
-                    'Trained an XGBoost item-level demand model outputting shift-specific prep quantities at 5:00 AM daily via automated email/Slack.',
-                    'Tracked theoretical vs. actual protein and produce usage across a 6-week pilot rollout.'
-                ],
-                kpis: [
-                    { label: 'Weekly Prep Variance', before: '6.8%', after: '3.4%', delta: '-50% Error' },
-                    { label: 'Monthly Waste Savings / Unit', before: '$0', after: '$4,200', delta: '+$403K/yr Portfolio' },
-                    { label: 'Friday Peak Stockouts', before: '4.2 items/wk', after: '0.6 items/wk', delta: '-85% Stockouts' }
-                ],
-                chartTitle: 'Simulated Theoretical vs. Actual Food Cost Variance (6-Week Rollout)',
-                chartBars: [
-                    { label: 'Wk 1 (Baseline)', pct: 88, val: '6.8%' },
-                    { label: 'Wk 2 (Shadow)', pct: 76, val: '5.9%' },
-                    { label: 'Wk 3 (Pilot)', pct: 61, val: '4.7%' },
-                    { label: 'Wk 5 (Live)', pct: 44, val: '3.4%' }
-                ],
-                takeaway: 'High-impact culinary analytics succeed through simplicity and workflow fit. By delivering predictions directly in familiar kitchen units—exact protein pounds and portion pans—teams achieved 95% voluntary adoption within two weeks.'
-            },
-            {
-                id: 'guest-clustering',
-                type: 'CASE STUDY',
-                category: 'guest',
-                categoryLabel: 'GUEST EXPERIENCE',
-                readTime: '6 MIN READ',
-                title: 'How Guest Segmentation Finds a Hotel\'s "Silent Regulars"',
-                subtitle: 'An approach to clustering POS checks and reservation history into guest archetypes and targeted plays, illustrated with a boutique hotel and dining group example.',
-                headlineMetric: '+14.2% Mid-Week Covers',
-                secondaryMetric: '+$18.50 Check Average Lift',
-                tags: ['K-Means Clustering', 'Resy API', 'SQL', 'Guest LTV'],
-                context: 'A 110-key boutique hotel with two flagship F&B outlets treated all non-hotel diners identically in its CRM—blasting generic weekend prix-fixe promotions that discounted loyal neighbors while failing to convert hotel guests into outlet diners.',
-                architecture: [
-                    'Joined anonymized POS check-level item affinities with Resy visit frequency, lead-time, and party-size attributes across 142,800 dining occasions.',
-                    'Engineered RFM (Recency, Frequency, Monetary) + beverage-to-food ratio features in Python (scikit-learn).',
-                    'Ran K-Means clustering (validated via Silhouette score) isolating 4 actionable cohorts: "Neighborhood Wine Regulars," "Expense-Account Diners," "Special-Occasion Splurgers," and "Transient Hotel Breakfast-Only."',
-                    'Built automated CRM export segments triggering tailored Tuesday/Wednesday sommelier-pairing invites.'
-                ],
-                kpis: [
-                    { label: 'Mid-Week Repeat Visit Rate', before: '18.4%', after: '32.6%', delta: '+14.2 pts' },
-                    { label: 'In-House Hotel Dinner Capture', before: '21.0%', after: '29.5%', delta: '+8.5 pts' },
-                    { label: 'Campaign Discount Margin', before: '62.0%', after: '74.5%', delta: 'Zero Blanket Comps' }
-                ],
-                chartTitle: 'Revenue Contribution by Discovered Guest Archetype',
-                chartBars: [
-                    { label: 'Neighborhood Regulars (19% of guests)', pct: 86, val: '44% Rev' },
-                    { label: 'Expense-Account Diners (14% of guests)', pct: 58, val: '29% Rev' },
-                    { label: 'Special-Occasion Splurgers (28%)', pct: 36, val: '18% Rev' },
-                    { label: 'One-and-Done / Transient (39%)', pct: 18, val: '9% Rev' }
-                ],
-                takeaway: 'Unsupervised behavioral clustering demonstrates that top regular diners value bespoke experiences and menu affinity far more than blanket discounting, empowering operators to protect gross margins while maximizing mid-week loyalty.'
-            },
-            {
-                id: 'beyond-spreadsheets',
-                type: 'CASE STUDY',
-                category: 'tech',
-                categoryLabel: 'REPORTING & TECH STACK',
-                readTime: '7 MIN READ',
-                title: 'How to Replace GM Spreadsheets with Automated Multi-Unit Reporting in 21 Days',
-                subtitle: 'A phased blueprint for consolidating POS, labor, and accounting data into next-morning prime cost visibility.',
-                headlineMetric: '12 Hrs/Wk Saved per GM',
-                secondaryMetric: '21-Day Deployment Blueprint',
-                tags: ['Data Engineering', 'SQL / Python ETL', '7shifts', 'Prime Cost'],
-                context: 'As hospitality groups scale from 3 to 15+ units, unified visibility becomes the key driver of profitability. By integrating Toast POS, 7shifts labor, Resy reservations, and accounting into an automated pipeline, leadership gains next-morning prime cost alerts rather than waiting for month-end reconciliation.',
-                architecture: [
-                    'Phase 1 (Days 1–5): Schema Audit & Canonical Entity Mapping—standardizing store IDs, day-parts, and chart-of-account mappings across every software vendor.',
-                    'Phase 2 (Days 6–14): Lightweight Python Ingestion & Cloud Warehouse—scheduled nightly extraction scripts loading raw immutable tables into PostgreSQL/BigQuery.',
-                    'Phase 3 (Days 15–21): Automated Prime Cost & Exception Alerting—SQL transformation views calculating daily SPLH (Sales Per Labor Hour) and theoretical COGS variance.'
-                ],
-                kpis: [
-                    { label: 'Weekly GM Admin Reporting', before: '12.5 hrs/wk', after: '0.0 hrs/wk', delta: '100% Automated' },
-                    { label: 'Prime Cost Visibility Lag', before: '21 Days (Post-Close)', after: 'Next Morning 7 AM', delta: 'Real-Time Control' },
-                    { label: 'Data Reconciliation Errors', before: '~6% Manual Drift', after: '<0.1% Automated', delta: 'Audit-Ready' }
-                ],
-                chartTitle: 'Where Operator Analytics Hours Go: Legacy vs. Automated ETL',
-                chartBars: [
-                    { label: 'Manual CSV Export & Cleanup (Before)', pct: 85, val: '85% Time' },
-                    { label: 'Decision Making & Coaching (Before)', pct: 15, val: '15% Time' },
-                    { label: 'Automated Pipeline Maintenance (After)', pct: 5, val: '5% Time' },
-                    { label: 'Margin Coaching & Execution (After)', pct: 95, val: '95% Time' }
-                ],
-                takeaway: 'A clean, modular Python and SQL warehouse built in three weeks delivers enterprise-grade intelligence at a fraction of the overhead, paying for itself inside 45 days through rapid, proactive margin management.'
-            },
-            {
-                id: 'saas-onboarding',
-                type: 'CASE STUDY',
-                category: 'tech',
-                categoryLabel: 'REPORTING & TECH STACK',
-                readTime: '5 MIN READ',
-                title: 'How Automated Menu & SKU Mapping Can Speed Up Hospitality SaaS Onboarding',
-                subtitle: 'An approach to normalizing inconsistent POS menus and vendor SKUs so new multi-unit customers go live in days instead of weeks.',
-                headlineMetric: '3 Wks -> 48 Hrs Onboarding',
-                secondaryMetric: '88% Less CS Engineering Load',
-                tags: ['Hospitality SaaS', 'Schema Mapping', 'Python', 'Data Hygiene'],
-                context: 'A Series B restaurant procurement and inventory SaaS startup had strong enterprise sales momentum, but new 20-to-50-unit clients stalled in implementation for weeks because every restaurant group named POS modifiers, PLUs, and vendor SKUs inconsistently.',
-                architecture: [
-                    'Analyzed 40+ historical client POS menu dumps (Toast, Aloha, Micros) to catalog recurring naming anomalies and modifier nesting patterns.',
-                    'Built a Python ingestion and fuzzy-matching normalization pipeline utilizing token similarity and rule-based hospitality taxonomy classifiers.',
-                    'Created an automated pre-flight validation report flagging unmapped high-volume menu items for rapid 15-minute customer sign-off.'
-                ],
-                kpis: [
-                    { label: 'Avg Enterprise Onboarding Time', before: '21 Days', after: '2 Days', delta: '-90% Cycle Time' },
-                    { label: 'Manual Data Mapping Hours / Deal', before: '34 hrs', after: '4 hrs', delta: '-88% CS Burden' },
-                    { label: 'First-Week Recipe Mapping Accuracy', before: '71%', after: '96.5%', delta: '+25.5 pts' }
-                ],
-                chartTitle: 'Implementation Bottleneck Compression (Days to Live Value)',
-                chartBars: [
-                    { label: 'Legacy Manual CSV Mapping', pct: 92, val: '21 Days' },
-                    { label: 'Semi-Automated Scripts (v1)', pct: 35, val: '8 Days' },
-                    { label: 'Production Python Taxonomy Engine', pct: 10, val: '2 Days' }
-                ],
-                takeaway: 'In hospitality SaaS, rapid customer onboarding directly accelerates net dollar retention. Combining deep POS domain expertise with automated Python data hygiene transforms customer implementation into a competitive advantage.'
-            },
-            {
-                // Client work (confirmed with Alex, Nov 2026).
-                id: 'opentable-aloha-handoff',
-                type: 'CASE STUDY',
-                clientWork: true,
-                category: 'guest',
-                categoryLabel: 'GUEST EXPERIENCE',
-                readTime: '3 MIN READ',
-                title: 'How a Nightly Printout Stopped Servers Missing Special Occasions',
-                subtitle: 'Guest special occasions lived only in OpenTable, not the POS, so servers kept missing them. The fix needed no new software: more OpenTable access for servers and a nightly list at every service station.',
-                headlineMetric: 'No new software',
-                secondaryMetric: '+0.3 OpenTable rating (multi-factor)',
-                tags: ['OpenTable', 'Service Design', 'Floor Operations', 'Information Flow'],
-                context: 'At a busy upscale restaurant, guest special occasions were recorded only in OpenTable, not in the Aloha POS that servers worked from, and servers kept missing them. Tables weren\'t assigned to servers before service, to stay flexible through shifting reservations and heavy walk-in traffic, so after seating a party the host had to track down the right server to pass the occasion along.',
-                architecture: [
-                    'Mapped where special-occasion information lived and where it got lost between the host stand and the floor.',
-                    'Rather than integrating OpenTable with Aloha, gave servers more access to OpenTable.',
-                    'Printed the night\'s special-occasion reservations before every service and posted them at each service station, next to the Aloha terminals and water pitchers, where servers stop throughout service.',
-                    'Kept tables unassigned for flexibility. Servers now check the list for their own tables instead of hosts chasing them down after seating.'
-                ],
-                kpis: [
-                    { label: 'Who connects an occasion to its table', before: 'Host chases server', after: 'Server checks list', delta: 'Hosts stay at the stand' },
-                    { label: 'New software or integrations', before: '—', after: 'None', delta: 'Printout + OpenTable access' },
-                    { label: 'OpenTable guest rating', before: 'Baseline', after: '+0.3', delta: 'Same period; multiple factors' }
-                ],
-                takeaway: 'Not every information silo needs an integration. Putting the information where servers already look, when they need it, solved the problem without new software and kept the floor flexible.'
-            },
-            {
-                // Client work (confirmed with Alex, Nov 2026).
-                id: 'sa-turn-incentives',
-                type: 'CASE STUDY',
-                clientWork: true,
-                category: 'service',
-                categoryLabel: 'SERVICE & INCENTIVES',
-                readTime: '3 MIN READ',
-                title: 'How Gamifying Turn Time Grew Covers 10% on Sold-Out Nights',
-                subtitle: 'At a busy upscale restaurant, defining one clear metric, putting it in front of the team, and sharing responsibility for turning tables let the dining room serve more of the demand it had been turning away.',
-                headlineMetric: '+10% Covers',
-                secondaryMetric: 'Sold-out Friday & Saturday nights',
-                tags: ['Incentive Design', 'Role Design', 'OpenTable', 'Table Turns'],
-                context: 'On Friday and Saturday nights the dining room was full and turning guests away, so every minute a table sat empty between parties was lost revenue. Turning tables was the server assistants\' job alone, and no one on the floor could see how long it was taking.',
-                architecture: [
-                    'Defined turn time as the time between when a party stands up and when the table is ready for the next party, tracked in OpenTable as the time a table spends in the "needs bussing" state.',
-                    'Put the average turn time in front of the team and gamified it, challenging server assistants to drive the average down.',
-                    'Made turning tables an explicit part of the hosts\' role as well as the server assistants\', whenever more than one host was on duty so one could always stay at the stand.',
-                    'Kept the changes in place beyond a pilot and compared covers on sold-out nights against the prior baseline.'
-                ],
-                kpis: [
-                    { label: 'Covers, sold-out Friday & Saturday nights', before: 'Baseline', after: '+10%', delta: '+10% covers' },
-                    { label: 'Covers, off-peak nights', before: 'Baseline', after: 'No change', delta: 'No turned-away demand to capture' },
-                    { label: 'New software required', before: '—', after: 'None', delta: 'Existing OpenTable data' }
-                ],
-                takeaway: 'The data to fix this already existed in OpenTable. What changed was defining one clear metric, putting it in front of the people who could move it, and sharing responsibility for it. The lift appeared only on sold-out nights, when there was turned-away demand to capture, which is exactly where to aim this kind of work.'
-            },
-            {
-                id: 'it-ecosystem-procurement',
-                type: 'CASE STUDY',
-                category: 'tech',
-                categoryLabel: 'REPORTING & TECH STACK',
-                readTime: '6 MIN READ',
-                title: 'The Hospitality IT Modernization Playbook: Ecosystem Assessment, Procurement, & Zero-Downtime Onboarding',
-                subtitle: 'A strategic framework for auditing legacy POS/PMS contracts, eliminating multi-vendor data silos, and architecting an interoperable tech stack without operational disruption.',
-                headlineMetric: '22% Software Cost Cut',
-                secondaryMetric: '100% Interoperability',
-                tags: ['Ecosystem Audit', 'Vendor Procurement', 'PMS / POS Integration', 'Change Management'],
-                context: 'Hospitality operators navigating rapid growth often operate complex tech stacks with overlapping software tools across POS, PMS, reservation, kitchen display, and labor platforms. Establishing an objective, vendor-agnostic architecture assessment ensures full system interoperability, streamlined licensing, and painless rollouts.',
-                architecture: [
-                    'Phase 1: Existing Ecosystem Assessment & Contract Audit—evaluating software agreements, API capabilities, licensing structures, and integration failure points across all properties.',
-                    'Phase 2: Vendor RFP Design & Objective Procurement—drafting requirements-driven RFPs, scoring POS/PMS/labor platforms against architectural interoperability, and negotiating vendor SLAs.',
-                    'Phase 3: Target Architecture & Integration Blueprint—designing canonical data schemas connecting front-of-house, kitchen, labor, and accounting systems into a single unified data foundation.',
-                    'Phase 4: Turnkey Onboarding & Change Management—phased rollout protocols, custom migration scripts for historical guest/sales data, and role-specific training modules for GMs, hosts, and service teams.'
-                ],
-                kpis: [
-                    { label: 'Annualized SaaS Licensing Spend', before: '$148,000 / yr', after: '$115,000 / yr', delta: '-22% Tech Bloat' },
-                    { label: 'Cross-System Integration Coverage', before: '38% (Siloed CSVs)', after: '100% (Direct APIs)', delta: 'Full Interoperability' },
-                    { label: 'Staff Implementation Onboarding Time', before: '6–8 Weeks', after: '10 Days / Outlet', delta: '-75% Rollout Drag' }
-                ],
-                chartTitle: 'Hospitality IT Spend & Integration Efficiency: Legacy Sprawl vs. Unified Architecture',
-                chartBars: [
-                    { label: 'Legacy Tech Sprawl (Redundant Licenses)', pct: 90, val: '$148K / yr' },
-                    { label: 'Post-Audit Rationalized Licensing', pct: 70, val: '$115K / yr' },
-                    { label: 'Legacy Manual CSV Reconciliations / Wk', pct: 85, val: '18 Hrs / Wk' },
-                    { label: 'Unified API Integration Maintenance', pct: 15, val: '1.5 Hrs / Wk' }
-                ],
-                takeaway: 'Technology investments succeed when systems integrate seamlessly with daily operations. An independent, vendor-agnostic ecosystem assessment ensures every platform actively supports your team, maximizes software ROI, and builds a cohesive data foundation for long-term growth.'
-            }
-        ];
-
         const $ = (sel, el = document) => el.querySelector(sel);
         const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 
-        publications.sort((a, b) => (b.clientWork ? 1 : 0) - (a.clientWork ? 1 : 0));
-
-        // --- Case study list ---
-        const caseList = $('#case-list');
-        const typeLabel = item => item.clientWork ? 'Client work' : 'Illustrative';
-
-        function renderCases(filter = 'all') {
-            const items = filter === 'all' ? publications : publications.filter(p => p.category === filter);
-            caseList.innerHTML = items.map(item => `
-                <li>
-                    <button type="button" class="case" data-id="${item.id}">
-                        <span class="case-meta"><span class="case-cat">${item.categoryLabel}</span><span>${typeLabel(item)}</span></span>
-                        <span class="case-main">
-                            <span class="case-title">${item.title}</span>
-                            <span class="case-sub">${item.subtitle}</span>
-                        </span>
-                        <span class="case-metric">
-                            <span class="metric-primary">${item.headlineMetric.replace('->', '→')}</span>
-                            <span class="metric-secondary">${item.secondaryMetric}</span>
-                        </span>
-                        <span class="case-arrow" aria-hidden="true">→</span>
-                    </button>
-                </li>
-            `).join('');
-        }
-
-        $$('.filter').forEach(btn => {
-            const key = btn.dataset.filter;
-            const count = key === 'all' ? publications.length : publications.filter(p => p.category === key).length;
-            btn.insertAdjacentHTML('beforeend', `<span class="count">${count}</span>`);
-            btn.addEventListener('click', () => {
-                $$('.filter').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-                renderCases(key);
-            });
-        });
-
-        caseList.addEventListener('click', e => {
-            const btn = e.target.closest('.case');
-            if (btn) openModal(btn.dataset.id);
-        });
-
-        renderCases();
-
-        // --- Reader dialog ---
-        const reader = $('#reader');
-        const readerBody = $('#reader-body');
-
-        function openModal(id) {
-            const item = publications.find(p => p.id === id);
-            if (!item) return;
-
-            $('#reader-meta').innerHTML = `<strong>${item.categoryLabel}</strong> · ${typeLabel(item)} · ${item.readTime}`;
-            $('#reader-foot-label').textContent = item.clientWork ? 'Par/Ex Analytics · Client work, anonymized' : 'Par/Ex Analytics · Illustrative brief';
-            readerBody.innerHTML = `
-                <header>
-                    <h2 id="reader-title" class="reader-title">${item.title}</h2>
-                    <p class="lede">${item.subtitle}</p>
-                </header>
-
-                <div class="table-scroll">
-                    <table class="kpi">
-                        <caption>${item.clientWork ? 'Measured results' : 'Simulated operational &amp; financial benchmarks'}</caption>
-                        <thead><tr><th>Metric</th><th>Before</th><th>After</th><th>Change</th></tr></thead>
-                        <tbody>
-                            ${item.kpis.map(k => `
-                                <tr><td>${k.label}</td><td>${k.before}</td><td>${k.after}</td><td class="delta">${k.delta}</td></tr>
-                            `).join('')}
-                        </tbody>
-                    </table>
-                </div>
-
-                <div class="reader-cols">
-                    <section>
-                        <h4>Context</h4>
-                        <p>${item.context}</p>
-                    </section>
-                    <section>
-                        <h4>Approach</h4>
-                        <ol class="approach">
-                            ${item.architecture.map(step => `<li><span>${step}</span></li>`).join('')}
-                        </ol>
-                    </section>
-                </div>
-
-                ${item.chartBars ? `
-                <figure class="bars">
-                    <figcaption>${item.chartTitle}</figcaption>
-                    ${item.chartBars.map(bar => `
-                        <div class="bar">
-                            <div class="bar-top"><span>${bar.label}</span><b>${bar.val}</b></div>
-                            <div class="bar-track"><div class="bar-fill" style="width: ${bar.pct}%"></div></div>
-                        </div>
-                    `).join('')}
-                </figure>` : ''}
-
-                <blockquote class="takeaway"><p>${item.takeaway}</p></blockquote>
-            `;
-
-            document.body.classList.add('modal-open');
-            reader.showModal();
-            readerBody.scrollTop = 0;
-        }
-
-        function closeModal() {
-            document.body.classList.remove('modal-open');
-            if (reader.open) reader.close();
-        }
-
-        reader.addEventListener('close', () => document.body.classList.remove('modal-open'));
-        reader.addEventListener('click', e => {
-            if (e.target === reader || e.target.closest('[data-close]')) closeModal();
-        });
-
-        // --- Prime cost estimator ---
-        const unitsSlider = $('#units-slider');
-        const revSlider = $('#rev-slider');
-        const primeSlider = $('#prime-slider');
-        const sliders = [unitsSlider, revSlider, primeSlider];
-
-        const formatCurrency = num => new Intl.NumberFormat('en-US', {
-            style: 'currency', currency: 'USD', maximumFractionDigits: 0
-        }).format(num);
-
-        function paintFill(input) {
-            const pct = (input.value - input.min) / (input.max - input.min) * 100;
-            input.style.setProperty('--fill', `${pct}%`);
-        }
-
-        function updateEstimator() {
-            const units = parseInt(unitsSlider.value, 10);
-            const revPerUnit = parseInt(revSlider.value, 10);
-            const currentPrime = parseFloat(primeSlider.value);
-
-            $('#units-val').textContent = `${units} ${units === 1 ? 'unit' : 'units'}`;
-            $('#rev-val').textContent = formatCurrency(revPerUnit);
-            $('#prime-val').textContent = `${currentPrime.toFixed(1)}%`;
-
-            const totalPortfolioRev = units * revPerUnit;
-            const primeCompressionRate = 0.025; // 2.5% recovery from waste + scheduling variance
-            const annualRecovery = totalPortfolioRev * primeCompressionRate;
-            const improvedPrime = Math.max(45, currentPrime - 2.5);
-
-            $('#annual-savings').textContent = formatCurrency(annualRecovery);
-            $('#monthly-savings').textContent = formatCurrency(annualRecovery / 12);
-            $('#new-prime').textContent = `${improvedPrime.toFixed(1)}%`;
-            $('#summary-rev').textContent = `$${(totalPortfolioRev / 1000000).toFixed(1)}M`;
-
-            sliders.forEach(paintFill);
-        }
-
-        sliders.forEach(s => s.addEventListener('input', updateEstimator));
-        updateEstimator();
-
-        // --- Diagnostic form ---
+        // --- Contact form ---
         const form = $('#diagnostic-form');
         const confirmation = $('#form-confirmation');
-        const sprintSelect = $('#sprint-select');
-
-        function selectSprintInForm(sprintName) {
-            const match = [...sprintSelect.options].find(o => o.value === sprintName);
-            if (match) sprintSelect.value = match.value;
-        }
-
+        const problemSelect = $('#problem');
         const segmentSelect = $('#segment');
 
         // Lightweight event hook: no-op unless an analytics script (Plausible) is loaded.
@@ -1285,15 +1138,39 @@
             if (typeof window.plausible === 'function') window.plausible(event, { props });
         }
 
-        $$('[data-sprint]').forEach(link => {
+        function selectOption(select, value) {
+            const match = [...select.options].find(o => o.value === value);
+            if (match) select.value = match.value;
+        }
+
+        // --- Story pop-ups ---
+        function openStory(id) {
+            const d = document.getElementById(id);
+            if (!d) return;
+            if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+            document.body.classList.add('modal-open');
+            track('Story Open', { story: id });
+        }
+        function closeStory(d) {
+            document.body.classList.toggle('modal-open', false);
+            if (typeof d.close === 'function') d.close(); else d.toggleAttribute('open', false);
+        }
+        $$('.story-open').forEach(btn => btn.addEventListener('click', () => openStory(btn.dataset.story)));
+        $$('dialog.story').forEach(d => {
+            d.addEventListener('close', () => document.body.classList.toggle('modal-open', false));
+            d.addEventListener('click', e => {
+                if (e.target === d || e.target.closest('[data-close]')) closeStory(d);
+            });
+        });
+
+        // Links that point at the form can preselect a problem or a workplace.
+        $$('[data-problem], [data-segment]').forEach(link => {
             link.addEventListener('click', () => {
-                selectSprintInForm(link.dataset.sprint);
-                if (link.dataset.segment) {
-                    const seg = [...segmentSelect.options].find(o => o.value === link.dataset.segment);
-                    if (seg) segmentSelect.value = seg.value;
-                }
-                form.elements.cta.value = link.dataset.sprint;
-                track('CTA Click', { cta: link.dataset.sprint });
+                if (link.dataset.problem) selectOption(problemSelect, link.dataset.problem);
+                if (link.dataset.segment) selectOption(segmentSelect, link.dataset.segment);
+                const cta = link.dataset.problem || link.dataset.segment;
+                form.elements.cta.value = cta;
+                track('CTA Click', { cta });
             });
         });
 
@@ -1361,8 +1238,9 @@
                 if (response.ok) {
                     const firstName = (data.name || '').trim().split(/\s+/)[0];
                     $('#confirmation-text').textContent =
-                        `Thanks${firstName ? ', ' + firstName : ''} — I’ll reply to ${data.email} within one business day to schedule your session.`;
-                    track('Diagnostic Request', { segment: data.segment, interest: data['sprint-select'] });
+                        `Thanks${firstName ? ', ' + firstName : ''}. I'll reply to ${data.email} within one business day.`;
+                    // Event name kept as before so existing analytics goals keep counting.
+                    track('Diagnostic Request', { segment: data.segment, problem: data.problem });
                     form.reset();
                     fillAttribution();
                     form.hidden = true;
