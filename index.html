@@ -116,7 +116,7 @@
         .kicker span + span::before { content: "/"; margin: 0 12px; color: var(--field); }
         h1 {
             font: 400 clamp(2.75rem, 6.2vw, 5.25rem)/1.02 var(--serif);
-            letter-spacing: -0.028em; max-width: 15ch;
+            letter-spacing: -0.028em; max-width: 20ch;
         }
         .hero-body { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; margin-top: 48px; }
         .hero-body p { font-size: 18px; line-height: 1.65; color: var(--ink-2); max-width: 60ch; }
@@ -356,6 +356,7 @@
 
         /* ---------- Repositioning (Dec 2026) ---------- */
         h1.h1-long { font-size: clamp(2.4rem, 4.8vw, 4.1rem); max-width: 21ch; }
+        @media (max-width: 480px) { .br-wide { display: none; } }
         .hero-body p + p { margin-top: 16px; }
         .sprints .pillar { align-self: start; }
         .pillar .pillar-sub { margin-top: 40px; }
@@ -502,7 +503,7 @@
         -->
         <section class="hero">
             <div class="wrap">
-                <h1 class="h1-long">Rigorous in method. Practical in result. Curious about every detail.</h1>
+                <h1>Hospitality operations,<br class="br-wide"> from the guest back.</h1>
 
                 <div class="hero-body">
                     <div>
