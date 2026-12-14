@@ -14,10 +14,15 @@
   .brand span { color: #7A2335; font-weight: 400; margin: 0 2px; }
   .brand small { font-size: 26px; font-weight: 400; color: #7B8088; margin-left: 10px; }
   h1 { font: 400 72px/1.04 'Newsreader', serif; letter-spacing: -0.03em; margin: 54px 0 0; max-width: 750px; }
-  .sub { margin-top: 30px; font-size: 30px; line-height: 1.35; color: #474C54; max-width: 700px; }
+  .sub { text-wrap: balance; margin-top: 30px; font-size: 30px; line-height: 1.35; color: #474C54; max-width: 700px; }
   .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 2px solid #16191D; padding-top: 22px; font-size: 24px; color: #474C54; }
   .foot b { color: #16191D; font-weight: 600; }
   .photo { position: absolute; right: 72px; top: 150px; width: 270px; height: 270px; border-radius: 50%; object-fit: cover; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); margin: 34px 0 0; max-width: 740px; border-top: 1.5px solid #16191D; }
+  .tiles > div { padding: 14px 18px 0; border-left: 1px solid #DDDAD2; }
+  .tiles > div:first-child { border-left: 0; padding-left: 0; }
+  .tiles dt { font: 400 32px/1.1 'Newsreader', serif; letter-spacing: -0.015em; }
+  .tiles dd { margin: 6px 0 0; font-size: 19px; line-height: 1.35; color: #474C54; }
 </style></head>
 <body>
   <div class="band"></div>
@@ -25,7 +30,11 @@
   <div class="wrap">
     <div class="brand">Par<span>/</span>Ex<small>Analytics</small></div>
     <h1>Hospitality operations,<br>from the guest back.</h1>
-    <p class="sub">Operations strategist fluent in people, process &amp; technology.</p>
+    <dl class="tiles">
+      <div><dt>Guests</dt><dd>First visits that turn into regulars.</dd></div>
+      <div><dt>Labor</dt><dd>Teams people want to join, and stay with.</dd></div>
+      <div><dt>Profit</dt><dd>Every seat, plate, and pour pulling its weight.</dd></div>
+    </dl>
     <div class="foot"><span><b>Alex Steingart</b> · Ex-CTO, SevenFifty · Cornell MMH ’26</span><span>parex-analytics.com</span></div>
   </div>
 </body></html>

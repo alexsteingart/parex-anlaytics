@@ -43,3 +43,14 @@ td.impact { color: #2C5A48; font-weight: 600; }
 .foot a { color: #16191D; text-decoration: none; }
 
 .partners h1 { font-size: 26pt; }
+.probs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.22in; }
+.probs h3 { font-size: 10.5pt; margin: 0; }
+.probs p { font-size: 8.8pt; color: #7B8088; margin: 1px 0 3px; line-height: 1.3; }
+.probs ul { margin: 0; padding: 0; list-style: none; }
+.probs li { font-size: 9.4pt; padding: 3px 0; border-bottom: 1px solid #DDDAD2; }
+.terms { background: #F1F0EA; padding: 0.1in 0.14in; margin-top: 0.12in; font-size: 10pt; font-weight: 600; }
+.operators h2 { margin-top: 0.14in; }
+.operators .cols li { font-size: 8.8pt; line-height: 1.3; padding: 2px 0; }
+.operators .probs li { padding: 2px 0; }
+.operators .terms { margin-top: 0.08in; padding: 0.07in 0.14in; }
+.operators .about img { width: 0.7in; height: 0.7in; }
