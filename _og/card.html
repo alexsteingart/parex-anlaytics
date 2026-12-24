@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<!-- Source for og-image.png (1200x630 link preview). Re-render:
+<!-- Dec 24, 2026: og-image.png was updated by placing the new logo over the old text mark, since no browser was available to re-render this file; re-render from here when you can.
+     Source for og-image.png (1200x630 link preview). Re-render:
      google-chrome --headless=new --hide-scrollbars --window-size=1200,630 \
        --virtual-time-budget=4000 --screenshot=og-image.png _og/card.html
      (run from the repo root, then move og-image.png into place) -->
@@ -12,6 +13,7 @@
   .wrap { position: absolute; left: 84px; right: 72px; top: 64px; bottom: 56px; display: flex; flex-direction: column; }
   .brand { font-size: 30px; font-weight: 600; letter-spacing: -0.01em; }
   .brand span { color: #7A2335; font-weight: 400; margin: 0 2px; }
+  .brand-logo { height: 64px; width: auto; display: block; margin-top: -12px; }
   .brand small { font-size: 26px; font-weight: 400; color: #7B8088; margin-left: 10px; }
   h1 { font: 400 72px/1.04 'Newsreader', serif; letter-spacing: -0.03em; margin: 54px 0 0; max-width: 750px; }
   .sub { text-wrap: balance; margin-top: 30px; font-size: 30px; line-height: 1.35; color: #474C54; max-width: 700px; }
@@ -28,7 +30,7 @@
   <div class="band"></div>
   <img class="photo" src="alex-steingart.jpg" alt="">
   <div class="wrap">
-    <div class="brand">Par<span>/</span>Ex<small>Analytics</small></div>
+    <img class="brand-logo" src="../brand/parex-logo.svg" alt="Par/Ex Analytics">
     <h1>Good service starts with<br>the people giving it.</h1>
     <dl class="tiles">
       <div><dt>Guests</dt><dd>First visits that turn into regulars.</dd></div>

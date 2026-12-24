@@ -23,7 +23,9 @@
         plausible.init()
     </script>
 
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
@@ -106,6 +108,9 @@
         .brand-mark { font-weight: 600; font-size: 19px; letter-spacing: -0.01em; }
         .brand-mark span { color: var(--wine); font-weight: 400; margin: 0 1px; }
         .brand-sub { font-size: 15px; color: var(--ink-3); }
+        .brand { align-items: center; }
+        .brand-logo { display: block; height: 44px; width: auto; }
+        .brand-logo-footer { height: 56px; }
         .nav { display: flex; gap: 32px; font-size: 14px; }
         .nav a { text-decoration: none; color: var(--ink-2); transition: color .15s; }
         .nav a:hover { color: var(--ink); }
@@ -481,8 +486,7 @@
     <header class="site-header">
         <div class="wrap">
             <a href="#top" class="brand" aria-label="Par/Ex Analytics home">
-                <span class="brand-mark">Par<span>/</span>Ex</span>
-                <span class="brand-sub">Analytics</span>
+                <img class="brand-logo" src="brand/parex-logo.svg" alt="Par/Ex Analytics" width="90" height="44">
             </a>
             <nav class="nav" aria-label="Primary">
                 <a href="#work">What I've done</a>
@@ -634,7 +638,7 @@
                     <div>
                         <p class="founder-name">Alex Steingart</p>
                         <p class="founder-role">Founder, Par/Ex Analytics</p>
-                        <p class="founder-creds">Cornell MMH ’26 · Duke B.S. Computer Science · WSET Level 2 · Ex-CTO, SevenFifty · Ex-VP Engineering, Provi</p>
+                        <p class="founder-creds">Cornell MMH ’26 · Duke B.S. Computer Science · WSET Level 2 · ServSafe Food Protection Manager · Ex-CTO, SevenFifty</p>
                         <div class="founder-links">
                             <a href="#" class="text-link" data-config-href="linkedin" hidden>LinkedIn <span class="arrow" aria-hidden="true">→</span></a>
                             <a href="#" class="text-link" data-config-href="github" hidden>GitHub <span class="arrow" aria-hidden="true">→</span></a>
@@ -979,7 +983,7 @@
         <div class="wrap">
             <div class="footer-top">
                 <div>
-                    <span class="brand-mark">Par<span>/</span>Ex Analytics</span>
+                    <img class="brand-logo brand-logo-footer" src="brand/parex-logo-for-dark.svg" alt="Par/Ex Analytics" width="115" height="56">
                     <p class="footer-tag">Real problems, told at their real size.</p>
                 </div>
                 <nav class="footer-nav" aria-label="Footer">
